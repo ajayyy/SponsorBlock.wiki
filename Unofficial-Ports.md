@@ -2,8 +2,8 @@ Some awesome people have made some ports of SponsorBlock to different platforms.
 
 I have not vetted any of these, so please do your own research to make sure there is nothing malicious. If you have something to add, or there is something I should remove, please contact me ([@ajayyy](https://github.com/ajayyy)).
 
-### Ports
+#### [MPV Media Player](https://mpv.io/):
 
-**[MPV Media Player](https://mpv.io/)**: [MPV_SponsorBlock](https://github.com/po5/mpv_sponsorblock) by [@po5](https://github.com/po5)
+[MPV_SponsorBlock](https://github.com/po5/mpv_sponsorblock) by [@po5](https://github.com/po5)
 
 MPV is a command line video player. I have not tested this myself, but this seems to be fully featured (skipping, submitting, voting and all). It also has the option to cache the database and only use the local database instead of pulling from the API.
