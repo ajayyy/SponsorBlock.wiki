@@ -1,6 +1,6 @@
 Some awesome people have made some ports of SponsorBlock to different platforms.
 
-I have not vetted any of these, so please do your own research to make sure there is nothing malicious. If you have something to add, or there is something I should remove, please contact me ([@ajayyy](https://github.com/ajayyy)).
+I have not vetted any of these, so please do your own research to make sure there is nothing malicious. If you have something to add, or think something should be removed, please contact me ([@ajayyy](https://github.com/ajayyy)).
 
 Please send issues/feature requests to the developer of the port.
 
