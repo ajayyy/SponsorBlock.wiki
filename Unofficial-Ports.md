@@ -8,4 +8,4 @@ Please send issues/feature requests to the developer of the port.
 
 [MPV_SponsorBlock](https://github.com/po5/mpv_sponsorblock) by [@po5](https://github.com/po5)
 
-MPV is a command line video player. I have not tested this myself, but this seems to be fully featured (skipping, submitting, voting and all). It also has the option to cache the database and only use the local database instead of pulling from the API.
+MPV is a command line video player. This is a fully-featured port of SponsorBlock (skipping, submitting, voting and all). It also has the option to cache the database and only use the local database instead of pulling from the API.
