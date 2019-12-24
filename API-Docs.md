@@ -1,6 +1,7 @@
 If you end up using the API, I'd love to know about how you're using it. Tell me about it by making a GitHub issue or emailing me :)
 
 Public API available at https://sponsor.ajay.app.
+<br/><sub>While this is a free unlimited use API, please don't abuse it. I have limited resources.</sub>
 ________________________________________________________________________________
 
 **GET** `/api/getVideoSponsorTimes`
