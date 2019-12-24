@@ -14,6 +14,6 @@ MPV is a command line video player. This is a fully-featured port of SponsorBloc
 
 [SponSkrub](https://github.com/faissaloo/SponSkrub) by [@faissaloo](https://github.com/faissaloo)
 
-SponSkrub will download YouTube videos using MPV and cut out the sponsored segments automatically using the SponsorBlock API.
+SponSkrub will cut out the sponsored segments of downloaded YouTube videos automatically using the SponsorBlock API.
 
 Note: There is no prebuilt release
