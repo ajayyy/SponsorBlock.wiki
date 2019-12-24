@@ -1,6 +1,6 @@
 Welcome to the SponsorBlock wiki!
 
-View the [API Docs](https://github.com/ajayyy/SponsorBlockServer#api-docs).
+View the [API Docs](https://github.com/ajayyy/SponsorBlock/wiki/API-Docs).
 
 View the [download links](https://github.com/ajayyy/SponsorBlock#sponsorblock).
 
