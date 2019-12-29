@@ -56,7 +56,7 @@ __________________________________________________________________
 
 __________________________________________________________________
 
-**POST** or **GET** <sup>(legacy)</sup> `/api/voteOnSponsorTime`
+**POST** <sup>or **GET** (legacy)</sup> `/api/voteOnSponsorTime`
 
 **Input**:
 ```
@@ -82,7 +82,7 @@ __________________________________________________________________
 
 __________________________________________________________________
 
-**POST** or **GET** <sup>(legacy)</sup> `/api/viewedVideoSponsorTime`
+**POST** <sup>or **GET** (legacy)</sup> `/api/viewedVideoSponsorTime`
 
 **Input**:
 ```
