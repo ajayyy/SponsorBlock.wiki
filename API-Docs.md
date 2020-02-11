@@ -5,7 +5,7 @@ If you end up using the API, I'd love to know about how you're using it. Tell me
 Public API available at https://api.sponsor.ajay.app.
 <br/><sub>While this is a free unlimited use API, please don't abuse it. I have limited resources.</sub>
 
-The API follows the [same license](https://creativecommons.org/licenses/by-nc-sa/4.0/) as the public database.
+The API follows the [same license](https://creativecommons.org/licenses/by-nc-sa/4.0/) as the public database unless you have explicit permission.
 ________________________________________________________________________________
 
 **GET** `/api/getVideoSponsorTimes`
