@@ -1,7 +1,6 @@
-# What makes a bad segment?
+Users are encouraged to **report** (AKA downvote) and **avoid making** segments with the following issues:
 
-Users are encouraged to report (AKA downvote) and avoid making segments with the following issues:
-
+1. **It's not a sponsor.** The extension will get categories in the future for things other than sponsors, but for now, only make segments containing advertisements *for someone else*, that the video creator gets money for
 1. **It cuts information relevant to the video's subject.** Always avoid this.
 2. **The whole video is about (or closely related to) the thing you're making a segment on.**
    * For example, if the whole video is a sponsor, don't make sponsor segments.
