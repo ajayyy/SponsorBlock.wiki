@@ -4,6 +4,12 @@ I have not vetted any of these, so please do your own research to make sure ther
 
 Please send issues/feature requests to the developer of the port.
 
+#### [MPV Media Player](https://mpv.io/):
+
+[MPV_SponsorBlock](https://github.com/po5/mpv_sponsorblock) by [@po5](https://github.com/po5)
+
+MPV is a command line video player. This is a fully-featured port of SponsorBlock (skipping, submitting, voting and all). It also has the option to cache the database and only use the local database instead of pulling from the API.
+
 #### [Kodi](https://kodi.tv/):
 
 [Script.Service.SponsorBlock](https://github.com/siku2/script.service.sponsorblock) by [@siku2](https://github.com/siku2)
