@@ -24,9 +24,7 @@ NewPipe is a third-party Android App for YouTube. A beta version is available th
 
 #### iOS:
 
-[iSponsorBlock](https://old.reddit.com/r/jailbreak/comments/fsl6ht/release_isponsorblock_skip_annyoing_sponsorships/) by [@Galactic-Dev](https://github.com/iSponsorBlock).
-
-[Source Code](https://github.com/Galactic-Dev/iSponsorBlock)
+[iSponsorBlock](https://github.com/Galactic-Dev/iSponsorBlock) by [@Galactic-Dev](https://github.com/iSponsorBlock).
 
 A jailbreak tweak that implements the implements SponsorBlock in the official YouTube app on iOS.
 
