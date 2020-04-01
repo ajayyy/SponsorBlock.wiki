@@ -22,6 +22,12 @@ Kodi is open source home theater software. This plugin uses the YouTube plugin.
 
 NewPipe is a third-party Android App for YouTube. A beta version is available that ads support for SponsorBlock.
 
+#### iOS:
+
+[iSponsorBlock](https://old.reddit.com/r/jailbreak/comments/fsl6ht/release_isponsorblock_skip_annyoing_sponsorships/) by [@iSponsorBlock](https://github.com/iSponsorBlock). [Source Code](https://github.com/Galactic-Dev/iSponsorBlock).
+
+NewPipe is a third-party Android App for YouTube. A beta version is available that ads support for SponsorBlock.
+
 #### Downloaded YouTube Videos:
 
 [SponSkrub](https://github.com/faissaloo/SponSkrub) by [@faissaloo](https://github.com/faissaloo)
