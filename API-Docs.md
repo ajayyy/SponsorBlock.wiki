@@ -1,8 +1,6 @@
 If you end up using the API, I'd love to know about how you're using it. Tell me about it by making a GitHub issue or emailing me :)
 
-**NOTICE: The API has now been moved to `https://api.sponsor.ajay.app` from `https://sponsor.ajay.app`.**
-
-Public API available at https://api.sponsor.ajay.app.
+Public API available at https://sponsor.ajay.app.
 <br/><sub>While this is a free unlimited use API, please don't abuse it. I have limited resources.</sub>
 
 The API follows the [same license](https://creativecommons.org/licenses/by-nc-sa/4.0/) as the public database unless you have explicit permission.
