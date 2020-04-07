@@ -1,9 +1,12 @@
 If you end up using the API, I'd love to know about how you're using it. Tell me about it by making a GitHub issue or emailing me :)
 
 Public API available at https://sponsor.ajay.app.
+Database download: http://sponsor.ajay.app/database.db
 <br/><sub>While this is a free unlimited use API, please don't abuse it. I have limited resources.</sub>
 
-The API follows the [same license](https://creativecommons.org/licenses/by-nc-sa/4.0/) as the public database unless you have explicit permission.
+If you're downloading the Database with any regularity, use this mirror to save bandwidth by @Joe-Dowd: https://sbmirror.etcinit.com/latest.db
+
+The API and database follow [this license](https://creativecommons.org/licenses/by-nc-sa/4.0/) unless you have explicit permission.
 ________________________________________________________________________________
 
 **GET** `/api/getVideoSponsorTimes`
