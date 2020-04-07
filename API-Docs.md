@@ -1,8 +1,9 @@
 If you end up using the API, I'd love to know about how you're using it. Tell me about it by making a GitHub issue or emailing me :)
 
 Public API available at https://sponsor.ajay.app.
-Database download: http://sponsor.ajay.app/database.db
 <br/><sub>While this is a free unlimited use API, please don't abuse it. I have limited resources.</sub>
+
+Database download: http://sponsor.ajay.app/database.db
 
 If you're downloading the Database with any regularity, use this mirror to save bandwidth by @Joe-Dowd: https://sbmirror.etcinit.com/latest.db
 
