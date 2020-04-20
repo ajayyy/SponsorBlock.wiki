@@ -4,4 +4,4 @@ This can be used with [Firefox for Android](https://play.google.com/store/apps/d
 
 Then, download the normal extension for your chosen browser.
 
-There is also a [beta port](https://github.com/ajayyy/SponsorBlock/wiki/Unofficial-Ports#android-newpipe) for SponsorBlock support in NewPipe. Download the "Test APK" link.
+There is also a [beta port](https://github.com/ajayyy/SponsorBlock/wiki/Unofficial-Ports#android-newpipe) for SponsorBlock support in NewPipe. Click the "Test APK" link.
