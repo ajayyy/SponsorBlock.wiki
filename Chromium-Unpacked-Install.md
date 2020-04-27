@@ -1,6 +1,6 @@
 # Important note
 
-Extensions installed as unpacked aren't updated automatically. To update the extension you should download it and install as unpacked again.
+Extensions installed as unpacked aren't updated automatically. To update the extension you should download it and click reload in the browser extension management page.
 
 # Download
 
