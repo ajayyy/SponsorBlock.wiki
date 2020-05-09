@@ -18,7 +18,7 @@ Kodi is open source home theater software. This plugin uses the YouTube plugin.
 
 #### Android: [NewPipe](https://newpipe.schabi.org/):
 
-[This PR](https://github.com/TeamNewPipe/NewPipe/pull/3205) by [@polymorphicshade](https://github.com/polymorphicshade)
+[This PR](https://github.com/TeamNewPipe/NewPipe/pull/3205#issuecomment-626002616) by [@polymorphicshade](https://github.com/polymorphicshade)
 
 NewPipe is a third-party Android App for YouTube. A beta version is available that ads support for SponsorBlock.
 
