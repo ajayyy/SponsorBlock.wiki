@@ -45,6 +45,7 @@ __________________________________________________________________
   videoID: string,
   startTime: float,
   endTime: float,
+  category: string,
   userID: string //This should be a randomly generated UUID stored locally (not the public one)
 }
 ```
