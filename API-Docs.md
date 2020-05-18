@@ -25,7 +25,7 @@ ________________________________________________________________________________
 **Response**:
 ```
 [{ // Array of this object
-   segments: float[], //[0, 15.23] start and end time in seconds
+   segment: float[], //[0, 15.23] start and end time in seconds
    UUID: string,
    category: string
 }]
