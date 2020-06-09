@@ -1,3 +1,7 @@
+**Not required since 2.0**
+
+-------------------------------------------
+
 Add the following to your "My Filters" section:
 
 ```
