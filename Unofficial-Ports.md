@@ -10,11 +10,15 @@ Please send issues/feature requests to the developer of the port.
 
 MPV is a command line video player. This is a fully-featured port of SponsorBlock (skipping, submitting, voting and all). It also has the option to cache the database and only use the local database instead of pulling from the API.
 
+--------------------------------------
+
 #### [Kodi](https://kodi.tv/):
 
 [Script.Service.SponsorBlock](https://github.com/siku2/script.service.sponsorblock) by [@siku2](https://github.com/siku2)
 
 Kodi is open source home theater software. This plugin uses the YouTube plugin.
+
+--------------------------------------
 
 #### Android: [NewPipe](https://newpipe.schabi.org/):
 
@@ -22,12 +26,15 @@ Kodi is open source home theater software. This plugin uses the YouTube plugin.
 
 NewPipe is a third-party Android App for YouTube. A beta version is available that ads support for SponsorBlock.
 
+--------------------------------------
+
 #### iOS:
 
 [iSponsorBlock](https://github.com/Galactic-Dev/iSponsorBlock) by [@Galactic-Dev](https://github.com/iSponsorBlock).
 
 A jailbreak tweak that implements the implements SponsorBlock in the official YouTube app on iOS.
 
+--------------------------------------
 
 #### Downloaded YouTube Videos:
 
