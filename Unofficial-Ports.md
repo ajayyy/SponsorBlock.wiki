@@ -36,12 +36,6 @@ A jailbreak tweak that implements the implements SponsorBlock in the official Yo
 
 #### Downloaded YouTube Videos:
 
-[TheFrenchGhostys-YouTube-DL-Archivist-Scripts](https://github.com/TheFrenchGhosty/TheFrenchGhostys-YouTube-DL-Archivist-Scripts)
-
-Set of scripts to automate archiving YouTube videos. Has support for cutting out sponsor segments.
-
---------------------------------------
-
 [SponSkrub](https://github.com/faissaloo/SponSkrub) by [@faissaloo](https://github.com/faissaloo)
 
 SponSkrub will cut out the sponsored segments of downloaded YouTube videos automatically using the SponsorBlock API.
