@@ -22,11 +22,11 @@ Kodi is open source home theater software. This plugin uses the YouTube plugin.
 
 [NewPipe Debug Build](https://github.com/TeamNewPipe/NewPipe/pull/3205#issuecomment-626002616) by [@polymorphicshade](https://github.com/polymorphicshade)
 
-NewPipe is a third-party Android App for YouTube. A beta version is available that adds support for SponsorBlock.
+NewPipe is a third-party Android App for YouTube. A beta version is available that adds support for SponsorBlock. Click the "Test APK" link.
 
 [Vanced 3rd Party Build](https://reddit.com/r/Vanced/comments/hf1jad/)
 
-Supports skipping. No voting or submitting.
+I do not recommend signing into your account with Vanced unless you have full trust in the developers of Vanced (This is not made by me).
 
 --------------------------------------
 
