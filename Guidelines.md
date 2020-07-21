@@ -1,4 +1,4 @@
-Users are encouraged to **downvote** (AKA report) and **avoid making** segments with the following issues:
+Users are encouraged to **downvote** and **avoid making** segments with the following issues:
 
 1. **The segment doesn't fit the category it's in.** For example, when using the "sponsor" category, segments should contain advertisements *for someone else*, that the video creator gets money for. Anything else should be either not submitted, or submitted as another category. See the options page for the current category list along with category descriptions. Extension versions prior to 2.0 do not support categories. All submissions should be a "sponsor".
 1. **It cuts information relevant to the video's subject.** Always avoid this.
