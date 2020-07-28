@@ -8,7 +8,7 @@ Please send issues/feature requests to the developer of the port. Use at your ow
 
 Close to feature parity with the extension and allows auto-skipping or manually skipping any category. This is a closed-source app not made by me, so you might not want to sign into a Google account.
 
-[NewPipe Debug Build](https://github.com/TeamNewPipe/NewPipe/pull/3205#issuecomment-626002616) by [@polymorphicshade](https://github.com/polymorphicshade)
+[NewPipe Debug Build](https://github.com/TeamNewPipe/NewPipe/pull/3205) by [@polymorphicshade](https://github.com/polymorphicshade)
 
 NewPipe is a third-party Android App for YouTube. A beta version is available that adds support for SponsorBlock. Click the "Test APK" link. This only allows skipping sponsors, not other categories.
 
