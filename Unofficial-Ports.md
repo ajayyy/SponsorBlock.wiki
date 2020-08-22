@@ -4,9 +4,9 @@ Please send issues/feature requests to the developer of the port. Use at your ow
 
 #### Android: 
 
-[Vanced 3rd Party Build](https://reddit.com/r/Vanced/comments/hf1jad/)
+The latest version of Vanced for YouTube <sup>Alternative: [Vanced 3rd Party Build](https://reddit.com/r/Vanced/comments/hf1jad/)</sup>
 
-Close to feature parity with the extension. This is a closed-source app not made by me, so you might not want to sign into a Google account.
+Support can be enabled in the settings. Close to feature parity with the extension. This is a closed-source app not made by me, so you might not want to sign into a Google account.
 
 [NewPipe Debug Build](https://github.com/TeamNewPipe/NewPipe/pull/3205) by [@polymorphicshade](https://github.com/polymorphicshade)
 
