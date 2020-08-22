@@ -8,6 +8,6 @@ Then, download the normal extension for your chosen browser.
 
 **Unofficial:**
 
-There is a [beta port](https://github.com/ajayyy/SponsorBlock/wiki/Unofficial-Ports#android) for SponsorBlock support in NewPipe. Click the "Test APK" link.
+The latest version of [Vanced](https://github.com/ajayyy/SponsorBlock/wiki/Unofficial-Ports#android) supports SponsorBlock. Enable it in the settings.
 
-There is a [Vanced 3rd Party Build](https://github.com/ajayyy/SponsorBlock/wiki/Unofficial-Ports#android) that has support for SponsorBlock.
+There is a [beta port](https://github.com/ajayyy/SponsorBlock/wiki/Unofficial-Ports#android) for SponsorBlock support in NewPipe. Click the "Test APK" link.
