@@ -7,8 +7,6 @@ Database download: http://sponsor.ajay.app/database.db
 
 Online Database Explorer (WIP by Lartza): https://sb.ltn.fi/
 
-If you're downloading the Database with any regularity, use this mirror by @Joe-Dowd to save bandwidth: https://sbmirror.etcinit.com/latest.db
-
 The API and database follow [this license](https://creativecommons.org/licenses/by-nc-sa/4.0/) unless you have explicit permission. [Attribution Template](https://gist.github.com/ajayyy/4b27dfc66e33941a45aeaadccb51de71)
 ________________________________________________________________________________
 
