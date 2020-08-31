@@ -8,6 +8,6 @@ Then, download the normal extension for your chosen browser.
 
 **Unofficial:**
 
-The latest version of [Vanced](https://github.com/ajayyy/SponsorBlock/wiki/Unofficial-Ports#android) supports SponsorBlock. Enable it in the settings.
+The latest version of [Vanced (Mod for Official YouTube App)](https://github.com/ajayyy/SponsorBlock/wiki/Unofficial-Ports#android) supports SponsorBlock. Enable it in the settings.
 
-There is a [beta port](https://github.com/ajayyy/SponsorBlock/wiki/Unofficial-Ports#android) for SponsorBlock support in NewPipe. Click the "Test APK" link.
+There is a [beta build of NewPipe](https://github.com/ajayyy/SponsorBlock/wiki/Unofficial-Ports#android) that includes SponsorBlock support. Click the "Test APK" link.
