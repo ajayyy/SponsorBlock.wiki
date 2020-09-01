@@ -4,7 +4,7 @@ Please send issues/feature requests to the developer of the port. Use at your ow
 
 #### Android: 
 
-[Vanced (Mod for Official YouTube App)](https://github.com/YTVanced/VancedManager/releases) <sup>([Source of the SponsorBlock parts](https://github.com/YTVanced/SponsorBlock))</sup>
+[Vanced (Mod for Official YouTube App)](https://github.com/YTVanced/VancedManager/releases) <sup>[(Source of the SponsorBlock parts)](https://github.com/YTVanced/SponsorBlock)</sup>
 
 Support can be enabled in the settings. Close to feature parity with the extension. This is a closed-source app not made by me, so you might not want to sign into a Google account.
 
