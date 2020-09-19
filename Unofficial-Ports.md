@@ -50,6 +50,4 @@ A jailbreak tweak that implements the implements SponsorBlock in the official Yo
 
 [SponSkrub](https://github.com/faissaloo/SponSkrub) by [@faissaloo](https://github.com/faissaloo)
 
-SponSkrub will cut out the sponsored segments of downloaded YouTube videos automatically using the SponsorBlock API.
-
-Note: There is no prebuilt release
+SponSkrub allows you to automatically either cut out sponsors and other segments by category or to mark them as chapters automatically, it includes a wrapper application for youtube-dl. Prebuilt releases are available for x86_64 Linux.
