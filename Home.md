@@ -6,4 +6,4 @@ View the [download links](https://github.com/ajayyy/SponsorBlock#sponsorblock).
 
 See [how it all works](https://ajay.app/blog.html#/tag=sponsorblock).
 
-Check out the [different ports](https://github.com/ajayyy/SponsorBlock/wiki/Unofficial-Ports) people have made.
+Check out the [different ports](https://github.com/ajayyy/SponsorBlock/wiki/3rd-Party-Ports) people have made.
