@@ -38,6 +38,14 @@ A CLI utility that will automatically detect all Chromecasts on the LAN, keep tr
 
 --------------------------------------
 
+#### Safari (macOS):
+
+[SponsorBlock for Safari](https://github.com/rakalix/SponsorBlock#sponsorblock-for-safari-macos) by [@rakalix](https://github.com/rakalix)
+
+Safari now supports WebExtensions, but they must be run through a converter and published on the AppStore. This is the main extension with some minor changes uploaded to the macOS AppStore by [@rakalix](https://github.com/rakalix). It costs 99$/year to be able to do this, so consider donating to them to support this. Ajay does not get these donations.
+
+--------------------------------------
+
 #### iOS:
 
 [iSponsorBlock](https://github.com/Galactic-Dev/iSponsorBlock) by [@Galactic-Dev](https://github.com/iSponsorBlock).
