@@ -1,1 +1,1 @@
-[This page has been moved moved here](https://github.com/ajayyy/SponsorBlock/wiki/3rd-Party-Ports)
+[This page has been moved moved](https://github.com/ajayyy/SponsorBlock/wiki/3rd-Party-Ports)
