@@ -112,7 +112,7 @@ __________________________________________________________________
 
 **POST** <sup>or **GET** (legacy)</sup> `/api/voteOnSponsorTime`
 
-**Input Normal Vote** (URL Parameters):
+**Input: Normal Vote** (URL Parameters):
 ```
 {
   UUID: string, //id of the sponsor being voted on
@@ -123,7 +123,7 @@ __________________________________________________________________
 
 OR
 
-**Input Category Vote** (URL Parameters):
+**Input: Category Vote** (URL Parameters):
 ```
 {
   UUID: string, //id of the sponsor being voted on
