@@ -112,12 +112,23 @@ __________________________________________________________________
 
 **POST** <sup>or **GET** (legacy)</sup> `/api/voteOnSponsorTime`
 
-**Input** (URL Parameters):
+**Input** Normal Vote (URL Parameters):
 ```
 {
   UUID: string, //id of the sponsor being voted on
   userID: string, //the local user id
   type: int //0 for downvote, 1 for upvote
+}
+```
+
+OR
+
+**Input** Category Vote (URL Parameters):
+```
+{
+  UUID: string, //id of the sponsor being voted on
+  userID: string, //the local user id
+  category: string //the name of the category to change this submission to
 }
 ```
 
