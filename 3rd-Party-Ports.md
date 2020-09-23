@@ -59,3 +59,9 @@ A jailbreak tweak that implements the implements SponsorBlock in the official Yo
 [SponSkrub](https://github.com/faissaloo/SponSkrub) by [@faissaloo](https://github.com/faissaloo)
 
 SponSkrub allows you to automatically either cut out sponsors and other segments by category or to mark them as chapters automatically, it includes a wrapper application for youtube-dl. Prebuilt releases are available for x86_64 Linux.
+
+
+
+## Other API Uses
+
+[tgAudioBot](https://github.com/infinityofspace/tgAudioBot) A telegram bot that downloads the audio from sent media. It cuts out sponsors from the audio by default.
