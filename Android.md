@@ -6,7 +6,7 @@ This can be used with a a chromium browser that supports extensions such as [Kiw
 
 Then, download the normal extension for your chosen browser.
 
-Note: The latest version of Firefox for Android has doesn't support SponsorBlock.
+Note: The latest version of Firefox for Android doesn't support SponsorBlock.
 
 **Unofficial:**
 
