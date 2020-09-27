@@ -8,7 +8,7 @@ Then, download the normal extension for your chosen browser.
 
 Note: The latest version of Firefox for Android doesn't support SponsorBlock.
 
-**Unofficial:**
+**3rd-Party:**
 
 The latest version of [Vanced (Mod for Official YouTube App)](https://github.com/ajayyy/SponsorBlock/wiki/3rd-Party-Ports#android) supports SponsorBlock. Enable it in the settings.
 
