@@ -20,6 +20,10 @@ NewPipe is a third-party Android App for YouTube. A beta version is available th
 
 MPV is a command line video player. This is a fully-featured port of SponsorBlock (skipping, submitting, voting and all). It also has the option to cache the database and only use the local database instead of pulling from the API.
 
+[MPV_SponsorBlock_Minimal](https://codeberg.org/jouni/mpv_sponsorblock_minimal) by [@jouni](https://codeberg.org/jouni)
+
+MPV is a command line video player. This is a more simple SponsorBlock plugin. There are no other functions in this other than the skipping segments.
+
 --------------------------------------
 
 #### [Kodi](https://kodi.tv/):
