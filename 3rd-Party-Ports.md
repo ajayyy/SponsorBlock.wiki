@@ -40,7 +40,7 @@ Kodi is open source home theater software. This plugin uses the YouTube plugin.
 
 A CLI utility that will automatically detect all Chromecasts on the LAN, keep track of what's playing, and automatically skip sponsors using the SponsorBlock API.
 
-[sponsorblockcast](https://github.com/nichobi/sponsorblockcast) by [@nichobi](https://github.com/nichobi)
+[SponsorBlockCast](https://github.com/nichobi/sponsorblockcast) by [@nichobi](https://github.com/nichobi)
 
 A CLI utility that will automatically detect all Chromecasts on the LAN, keep track of what's playing, and automatically skip sponsors using the SponsorBlock API inspired by CastBlock but written from scratch to avoid some of its pitfalls.
 
