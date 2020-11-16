@@ -76,4 +76,16 @@ SponSkrub allows you to automatically either cut out sponsors and other segments
 
 ## Other API Uses
 
+
+### YouTube Frontends
+
+[Piped](https://github.com/TeamPiped/Piped-Frontend)
+
+[yt-local](https://github.com/user234683/youtube-local)
+
+
+### Other
+
+[Spidey](https://github.com/caneleex/Spidey) Discord music bot that skips non music sections.
+
 [tgAudioBot](https://github.com/infinityofspace/tgAudioBot) A telegram bot that downloads the audio from sent media. It cuts out sponsors from the audio by default.
