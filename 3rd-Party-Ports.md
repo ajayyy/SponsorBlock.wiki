@@ -83,7 +83,7 @@ SponSkrub allows you to automatically either cut out sponsors and other segments
 
 [yt-local](https://github.com/user234683/youtube-local)
 
-# Dataset Uses
+### Dataset Uses
 
 For uses of the direct dataset, such as in neural networks, see https://github.com/ajayyy/SponsorBlock/wiki/Dataset-Uses
 
