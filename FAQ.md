@@ -15,7 +15,7 @@ If you're on Discord, feel free to report it in the #incorrect-submissions chann
 * There is a minimum length for Sponsor segments
 
 403: Rejected by auto moderator:
-* A human moderator has locked the category or the complete video, all the segments that are needed are there and timed perfectly.  If there isn't already a segment where you want to add one, try reloading the video. Make sure that you have activated all categories, as the segment you want to add is maybe in the wrong category. The video is locked is to prevent spamming of bad segments that need to be removed later
+* A human moderator has locked the category or the complete video, all the segments that are needed are there and timed perfectly.  If there isn't already a segment where you want to add one, try reloading the video. Make sure that you have activated all categories, as the segment you want to add is maybe in the wrong category. The video is locked to prevent spamming of bad segments that need to be removed later.
 
 409: Duplicate: You already submitted this segment, delete the one you can still add and all should be good
 
