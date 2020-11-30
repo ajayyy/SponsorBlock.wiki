@@ -3,7 +3,7 @@
 1. [I noticed an incorrect submission. What do I do?](#2-i-noticed-an-incorrect-submission-what-do-i-do)
 1. [Why am I getting an error when trying to submit a segment?](#3-why-am-i-getting-an-error-when-trying-to-submit-a-segment)
 1. [How exactly is “non-music” supposed to co-exist with other categories?](#4-how-exactly-is-non-music-supposed-to-co-exist-with-other-categories)
-1. [What are some more advanced tips to submitting?](#5-what-are-some-more-advanced-tips-to-submitting)
+1. [What are some more advanced tips for submitting?](#5-what-are-some-more-advanced-tips-for-submitting)
 1. [How to browse the database and view all my submissions with details?](#6-how-to-browse-the-database-and-view-all-my-submissions-with-details)
 1. [Can I edit/remove the segment that I uploaded?](#7-can-i-editremove-the-segment-that-i-uploaded)
 1. [I think my segment might have been deleted. Why?](#8-i-think-my-segment-might-have-been-deleted-why)
@@ -52,6 +52,8 @@ These are some steps to take if you’re willing to spend a little bit more time
 ## 6) How to browse the database and view all my submissions with details?
 * You can view the database and all submissions on this website: https://sb.ltn.fi/ (this should update every 5 minutes)
 * You can download the entire database [here](https://sponsor.ajay.app/database.db).
+
+Note: Your public user ID in the database is different than your private one in the SponsorBlock options tab.
 
 ## 7) Can I edit/remove the segment that I uploaded?
 Once a segment is uploaded, it can't be edited, but you can easily remove the ones you have submitted. For that you need to skip your uploaded segment and downvote it in the little pop up, choosing "Incorrect/Wrong Timing". You can then resubmit it with corrected timestamps if needed.
