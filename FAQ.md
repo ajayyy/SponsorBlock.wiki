@@ -43,11 +43,11 @@ In the end, the video should resemble the Spotify or any other mix version as cl
 ## 5) What are some more advanced tips for submitting?
 These are some steps to take if you’re willing to spend a little bit more time to ensure perfect submissions:
 * First of all, activate all categories. This ensures that you don't accidentally submit a segment that already exists in an other category
-* When there is a visible transition and a small margin of error, don’t try to get it right with play/pause. Use the "," and "." keys and count frames. Pay attention if the video is 30 or 60 fps. If possible, make your segments start two frames early on 30 fps videos and four frames early on 60 fps videos, so there isn't an annoying bump
+* When there is a visible transition and a small margin of error, don’t try to get it right with play/pause. Use the "," and "." keys and move frame by frame. Pay attention if the video is 30 or 60 fps. If possible, make your segments start two frames early on 30 fps videos and four frames early on 60 fps videos, so there isn't an annoying bump
 * Segments of different categories that are right next to each other should *slightly* overlap. The reason for this is that every segment should be correct and seamless on its own and make sense from a perspective of a user with only one category enabled.
 * If you submit a long intermission segment on a live-streamed video, take a look at it after some time. Very often large chunks of such videos are removed afterwards with YouTube trimming tool by the streamer, which messes up the submissions and makes it necessary to delete them.
 * When adjusting a non-music segment in the editing box, changing the playback speed to 0.25 allows for much greater precision, letting you place your segment as close to the music as possible without accidentally cutting any of it.
-* If the video has subtitles, even auto-generated ones, you can open the transcript and search for keywords. If the creator introduces a sponsor at the beginning of a long video, you could for example search their name to check if they're briefly mentioned later.
+* If the video has subtitles, even auto-generated ones, you can open the transcript and search for keywords. If the creator introduces a sponsor at the beginning of a long video, you could for example search their name or other keywords like "sponsor", "subscribe", etc to check if they're briefly mentioned later.
 
 ## 6) How to browse the database and view all my submissions with details?
 * You can view the database and all submissions on this website: https://sb.ltn.fi/ (this should update every 5 minutes)
