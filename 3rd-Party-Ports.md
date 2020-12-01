@@ -8,9 +8,9 @@ These are not made or reviewed by me. Please send issues/feature requests to the
 
 Support can be enabled in the settings. Close to feature parity with the extension. This is a closed-source app not made by me, so you might not want to sign into a Google account.
 
-[NewPipe Debug Build](https://github.com/TeamNewPipe/NewPipe/pull/3205) by [@polymorphicshade](https://github.com/polymorphicshade)
+[NewPipe x SponsorBlock (Fork of NewPipe)](https://github.com/polymorphicshade/NewPipe/releases) by [@polymorphicshade](https://github.com/polymorphicshade)
 
-NewPipe is a third-party Android App for YouTube. A beta version is available that adds support for SponsorBlock. Click the "Test APK" link. This does only supports auto skip, not manual skip.
+NewPipe is a third-party Android App for YouTube. This fork supports skipping all categories, channel whitelisting and colour on the seekbar. This only supports auto skip, not manual skip.
 
 --------------------------------------
 
