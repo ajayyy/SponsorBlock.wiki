@@ -12,4 +12,4 @@ Note: The latest version of Firefox for Android doesn't support SponsorBlock.
 
 The latest version of [Vanced (Mod for Official YouTube App)](https://github.com/ajayyy/SponsorBlock/wiki/3rd-Party-Ports#android) supports SponsorBlock. Enable it in the settings.
 
-There is a [fork of NewPipe](https://github.com/polymorphicshade/NewPipe/releases) that supports SponsorBlock. Enable it in settings.
+There is a [fork of NewPipe](https://github.com/polymorphicshade/NewPipe#newpipe-x-sponsorblock) that supports SponsorBlock. Enable it in settings.
