@@ -99,9 +99,12 @@ ________________________________________________________________________________
 [{ // Array of this object
    "videoID": string,
    "hash": string, // The full hash
-   segment: float[], //[0, 15.23] start and end time in seconds
-   UUID: string,
-   category: string
+   "segment": [{ // Array of this object
+       segment: float[], //[0, 15.23] start and end time in seconds
+       UUID: string,
+       category: string
+   }]
+   
 }]
 ```
 
