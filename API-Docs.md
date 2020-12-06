@@ -3,11 +3,11 @@ If you end up using the API, I'd love to know about how you're using it. Tell me
 Public API available at https://sponsor.ajay.app.
 <br/><sub>While this is a free unlimited use API, please don't abuse it. I have limited resources.</sub>
 
-Database download: http://sponsor.ajay.app/database.db
-
 Online Database Explorer (By Lartza): https://sb.ltn.fi/
 
 The API and database follow [this license](https://github.com/ajayyy/SponsorBlock/wiki/Database-and-API-License) unless you have explicit permission. [Attribution Template](https://gist.github.com/ajayyy/4b27dfc66e33941a45aeaadccb51de71)
+
+<sub>[Database Dump](https://sponsor.ajay.app/database.db) | [Webhook Docs](https://github.com/ajayyy/SponsorBlock/wiki/Webhooks)</sub>
 ________________________________________________________________________________
 
 **GET** `/api/skipSegments`
