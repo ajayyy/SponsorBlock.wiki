@@ -62,7 +62,7 @@ Safari now supports WebExtensions, but they must be run through a converter and 
 
 [iSponsorBlock](https://github.com/Galactic-Dev/iSponsorBlock) by [@Galactic-Dev](https://github.com/iSponsorBlock).
 
-A jailbreak tweak that implements the implements SponsorBlock in the official YouTube app on iOS.
+A jailbreak tweak that implements SponsorBlock in the official YouTube app on iOS.
 
 --------------------------------------
 
