@@ -9,7 +9,7 @@
 1. [I think my segment might have been deleted. Why?](#8-i-think-my-segment-might-have-been-deleted-why)
 1. [How does voting work and what do certain amounts of votes mean?](#9-how-does-voting-work-and-what-do-certain-amounts-of-votes-mean)
 1. [Can I use SponsorBlock on platforms other than PC?](#10-can-i-use-sponsorblock-on-platforms-other-than-pc)
-1. [How can I transfer my Vanced userID to the desktop extension?](#11-how-can-i-transfer-my-Vanced-userID-to-the-desktop extension)
+1. [How can I transfer my Vanced userID to the desktop extension?](#11-how-can-i-transfer-my-vanced-userid-to-the-desktop-extension)
 1. [Can I create skip segments just for myself?](#12-can-i-create-skip-segments-just-for-myself)
 1. [How about adding the “off-topic” category to get straight to the video’s topic?](#13-how-about-adding-the-off-topic-category-to-get-straight-to-the-videos-topic)
 1. [Is there any AI involved?](#14-is-there-any-ai-involved)
