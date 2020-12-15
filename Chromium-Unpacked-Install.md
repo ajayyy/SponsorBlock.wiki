@@ -10,7 +10,9 @@ Go to the releases and download "ChromeExtension.zip". Extract it to a directory
 
 1. Open the "Extensions" page (chrome://extensions/) in the browser and turn on the "Developer mode".
 
-2. Click on the "Load unpacked" button and select the directory where the built extension is placed.
+2. Click on the "Load unpacked" button and select the directory you extracted the zip to.
+
+![Load unpacked button](https://camo.githubusercontent.com/52ad903185ee381cf30ed2934d0e7d12d791c920c77131617233ad17303cb35f/68747470733a2f2f692e696d6775722e636f6d2f786463686451612e706e67)
 
 ### Credit
 
