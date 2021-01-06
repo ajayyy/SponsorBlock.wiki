@@ -1,4 +1,4 @@
-Some awesome people have made some ports of SponsorBlock to different platforms.
+Some awesome people have made ports of SponsorBlock to different platforms.
 
 These are not made or reviewed by me. Please send issues/feature requests to the developer of the port. Use at your own risk.
 
