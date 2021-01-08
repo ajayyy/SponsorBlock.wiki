@@ -81,6 +81,8 @@ SponSkrub allows you to automatically either cut out sponsors and other segments
 
 ### YouTube Frontends
 
+[ViewTube](https://github.com/ViewTube/viewtube-vue)
+
 [Piped](https://github.com/TeamPiped/Piped-Frontend)
 
 [yt-local](https://github.com/user234683/youtube-local)
