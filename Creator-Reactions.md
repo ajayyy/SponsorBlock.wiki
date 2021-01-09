@@ -15,6 +15,8 @@ CensiCLICK (well-done animated explainer): https://www.youtube.com/watch?v=38dWa
 
 Hex DSL: https://www.youtube.com/watch?v=fvzlbCpmiZA
 
+Crane Reviews: https://www.youtube.com/watch?v=TejQbCs7duo
+
 Koshy George: https://www.youtube.com/watch?v=rJ5EQ-KtpdA
 
 UsefulVid: https://www.youtube.com/watch?v=QkDyaR_mOrg (German: https://www.youtube.com/watch?v=MqHw7b6Lm1c)
