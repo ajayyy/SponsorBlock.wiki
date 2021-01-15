@@ -14,8 +14,8 @@ ________________________________________________________________________________
 **Response**:
 ```
 {
-  sponsorTimes: array [float],
-  UUIDs: array [string] //The ID for this sponsor time, used to submit votes
+  sponsorTimes: [[startTime: float, endTime float]], // Time in seconds
+  UUIDs: string[] //The ID for this sponsor time, used to submit votes
 }
 ```
 
