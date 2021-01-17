@@ -4,6 +4,8 @@ Public API available at https://sponsor.ajay.app.
 <br/><sub>While this is a free unlimited use API, please don't abuse it. I have limited resources.</sub>
 
 Online Database Explorer (By Lartza): https://sb.ltn.fi/
+Database Mirror (5 min update time, provided by Lartza): https://sb.ltn.fi/database.db
+Slim Database Mirror (5 min update time, provided by Lartza): https://sb.ltn.fi/database_slim.db
 
 The API and database follow [this license](https://github.com/ajayyy/SponsorBlock/wiki/Database-and-API-License) unless you have explicit permission. [Attribution Template](https://gist.github.com/ajayyy/4b27dfc66e33941a45aeaadccb51de71)
 
