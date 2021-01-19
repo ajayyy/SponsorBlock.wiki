@@ -70,11 +70,13 @@ A jailbreak tweak that implements SponsorBlock in the official YouTube app on iO
 
 #### Downloaded YouTube Videos:
 
+[yt-dlp](https://github.com/pukkandan/yt-dlp#sponskrub-sponsorblock-options) by [@pukkandan](https://github.com/pukkandan) and others
+
+Fork of yt-dl that uses a fork of SponSkrub to remove sponsors and/or other categories from your downloaded videos automatically.
+
 [SponSkrub](https://github.com/faissaloo/SponSkrub) by [@faissaloo](https://github.com/faissaloo)
 
 SponSkrub allows you to automatically either cut out sponsors and other segments by category or to mark them as chapters automatically, it includes a wrapper application for youtube-dl. Prebuilt releases are available for x86_64 Linux.
-
-
 
 ## Other API Uses
 
