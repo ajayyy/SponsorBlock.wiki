@@ -16,6 +16,14 @@ Support can be enabled in the settings. Close to feature parity with the extensi
 
 --------------------------------------
 
+#### Android TV: 
+
+[SmartTubeNext](https://github.com/yuliskov/SmartTubeNext/) (Beta version only right now)
+
+Third party TV interface for YouTube. Only supports skipping sponsors, no categories or seek bar highlighting.
+
+--------------------------------------
+
 #### [MPV Media Player](https://mpv.io/):
 
 [MPV_SponsorBlock](https://github.com/po5/mpv_sponsorblock) by [@po5](https://github.com/po5)
