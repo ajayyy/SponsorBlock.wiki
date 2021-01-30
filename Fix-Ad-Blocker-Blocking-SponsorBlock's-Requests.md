@@ -10,3 +10,7 @@ Add the following to your "My Filters" section:
 ```
 
 The first allows SponsorBlock to get YouTube video info. The second allows it to get sponsors from the database.
+
+***
+
+It seems something else is causing this as well. For now, please disable the "Unlisted check" setting until it is fixed.
