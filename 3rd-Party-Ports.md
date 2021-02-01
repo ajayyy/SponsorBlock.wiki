@@ -18,7 +18,7 @@ Support can be enabled in the settings. Close to feature parity with the extensi
 
 #### Android TV: 
 
-[SmartTubeNext](https://github.com/yuliskov/SmartTubeNext/)
+[SmartTubeNext](https://github.com/yuliskov/SmartTubeNext/) by [@yuliskov](https://github.com/yuliskov/)
 
 Third party TV interface for YouTube. Only supports skipping sponsors, no categories or seek bar highlighting.
 
