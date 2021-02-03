@@ -1,5 +1,3 @@
-***
-
 **It seems something else is causing this as well**. For now, please disable the "Unlisted check" setting until it is fixed.
 
 ***
