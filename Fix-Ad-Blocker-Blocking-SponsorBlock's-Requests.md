@@ -4,9 +4,8 @@
 
 **Not required since 2.0**
 
-Old solution:
-
 -------------------------------------------
+
 
 Add the following to your "My Filters" section:
 
