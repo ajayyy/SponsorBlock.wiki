@@ -6,6 +6,7 @@
 
 -------------------------------------------
 
+Old solution:
 
 Add the following to your "My Filters" section:
 
