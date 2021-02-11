@@ -13,7 +13,7 @@
 1. [How can I transfer my Vanced userID to the desktop extension?](#12-how-can-i-transfer-my-vanced-userid-to-the-desktop-extension)
 1. [Can I create skip segments just for myself?](#13-can-i-create-skip-segments-just-for-myself)
 1. [How about adding the “off-topic” category to get straight to the video’s topic?](#14-how-about-adding-the-off-topic-category-to-get-straight-to-the-videos-topic)
-1. [Is there any AI involved?](#14-is-there-any-ai-involved)
+1. [Is there any AI involved?](#15-is-there-any-ai-involved)
 ***
 
 ## 1) What are the most frequent mistakes when submitting segments?
