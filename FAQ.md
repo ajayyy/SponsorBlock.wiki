@@ -1,6 +1,6 @@
 ### Table of contents    
 1. [What are the most frequent mistakes when submitting segments?](#1-what-are-the-most-frequent-mistakes-when-submitting-segments)
-1. [I noticed an incorrect submission. What do I do?](#2-i-noticed-an-incorrect-submission-what-do-i-do)
+1. [I noticed an incorrect submission. What should I do?](#2-i-noticed-an-incorrect-submission-what-should-i-do)
 1. [Why am I getting an error when trying to submit a segment?](#3-why-am-i-getting-an-error-when-trying-to-submit-a-segment)
 1. [How exactly is “non-music” supposed to co-exist with other categories?](#4-how-exactly-is-non-music-supposed-to-co-exist-with-other-categories)
 1. [What are some more advanced tips for submitting?](#5-what-are-some-more-advanced-tips-for-submitting)
@@ -23,8 +23,9 @@
 * Segments at the very beginning not starting precisely at 0:00, but rather something like 0.02137 seconds into the video. Similarly, segments not sticking to the exact end of the video when they should.
 * Misunderstanding of the intermission category. More often than not, if should not contain any spoken words, and it's not meant for just about anything that users find insignificant, like the creator saying "hello."
 
-## 2) I noticed an incorrect submission. What do I do?
-The first thing you can do is simply downvote it in the pop-up. If it is just the wrong category but correctly timed you can select "wrong category".
+## 2) I noticed an incorrect submission. What should I do?
+The first thing you can do is simply downvote it in the pop-up. If it's just the wrong category but correctly timed, you can select "Wrong Category". Additionally, when the timing of an existing segment could be better, submitting your own correct segment in its place may reduce the amount of times the faulty one appears.    
+    
 If you're on SponsorBlock [Discord server](https://discord.gg/QnmVMpU), feel free to report it in the #incorrect-submissions channel, where a moderator can take a look at it. Even if the video is not in English, you can still give it a shot. Especially if you believe it’s a purposefully malicious spam, we would really like to be notified.
 
 ## 3) Why am I getting an error when trying to submit a segment?
@@ -44,8 +45,8 @@ In the end, the video should resemble the Spotify or any other mix version as cl
 
 ## 5) What are some more advanced tips for submitting?
 These are some steps to take if you’re willing to spend a little bit more time to ensure perfect submissions:
-* First of all, activate all categories. This ensures that you don't accidentally submit a segment that already exists in an other category
-* When there is a visible transition and a small margin of error, don’t try to get it right with play/pause. Use the "," and "." keys and move frame by frame. Pay attention if the video is 30 or 60 fps. If possible, make your segments start two frames early on 30 fps videos and four frames early on 60 fps videos, so there isn't an annoying bump
+* First of all, activate all categories. This ensures that you don't accidentally submit a segment that already exists in an other category.
+* When there is a visible transition and a small margin of error, don’t try to get it right with play/pause. Use the "," and "." keys and move frame by frame. Pay attention if the video is 30 or 60 fps. If possible, make your segments start two frames early on 30 fps videos and four frames early on 60 fps videos, so there isn't an annoying bump.
 * Segments of different categories that are right next to each other should *slightly* overlap. The reason for this is that every segment should be correct and seamless on its own and make sense from a perspective of a user with only one category enabled.
 * If you submit a long intermission segment on a live-streamed video, take a look at it after some time. Very often large chunks of such videos are removed afterwards with YouTube trimming tool by the streamer, which messes up the submissions and makes it necessary to delete them.
 * When adjusting a non-music segment in the editing box, changing the playback speed to 0.25 allows for much greater precision, letting you place your segment as close to the music as possible without accidentally cutting any of it.
@@ -58,18 +59,20 @@ These are some steps to take if you’re willing to spend a little bit more time
 Note: Your public userID in the database is different than your private one in the SponsorBlock options tab.
 
 ## 7) Can I edit/remove the segment that I uploaded?
-Once a segment is uploaded, it can't be edited, but you can easily remove the ones you have submitted. To remove a segment, skip it and downvote it in the little pop up choosing "Incorrect/Wrong Timing". You can then resubmit it with corrected timestamps if needed.
+Once your segment is uploaded, you can still easily remove it or change its category by clicking thumbs down on the skip notice and choosing "Incorrect/Wrong Timing" or "Wrong Category" respectively. In case of your own submissions, your votes will have an immediate effect.
+    
+Editing timestamps of submitted segments is not possible, so in order to correct a segment downvote it and submit a new one.
 
 ## 8) I think my segment might have been deleted. Why?
 One possibility is that other users downvoted it. If it was removed by a moderator however, possible reasons include:
-* Some other submission in that place was a bit better (even if it’s just tenths of a second, it does make a difference)
+* Some other submission in that place was a bit better (even if it’s just a fraction of a second, it does make a difference)
 * It was against the [guidelines](https://github.com/ajayyy/SponsorBlock/wiki/Guidelines)
 * Any mistake mentioned in [answer #1](#1-what-are-the-most-frequent-mistakes-when-submitting-segments)
 
 ## 9) How does voting work and what do certain amounts of votes mean?
 Overlapping segments of the same category don't get shown all at once, but instead compete with each other, appearing to users one at a time. The amount of votes determines how likely your submission is to be shown over the other ones. You can read more about the algorithm and grouping similar segments [here](https://blog.ajay.app/voting-and-pseudo-randomness-or-sponsorblock-or-youtube-sponsorship-segment-blocker).
 
-When a submission reaches the score of -2 or lower, it gets removed and will not appear anymore for users, but can still be found in the database. It also takes two votes to change the category of an existing segment.    
+When a submission reaches the score of -2 or lower, it gets removed and will not appear anymore for users, but can still be found in the database. It also takes two votes to change the category of someone else's segment.    
     
 If a segment's vote score equals 10 000 (or is very close to it), it means the person who submitted it is a SponsorBlock VIP. VIPs act like moderators and their submissions are prioritized due to them being trusted.
 
