@@ -1,4 +1,4 @@
-**It seems something else is causing this as well**. For now, please disable the "Unlisted check" setting until it is fixed. Please see https://github.com/ajayyy/SponsorBlock/issues/635 for updates.
+**It seems something else is causing this as well**. For now, please disable the "Unlisted check" setting and/or whitelisting until it is fixed. Please see https://github.com/ajayyy/SponsorBlock/issues/635 for updates.
 
 ***
 
