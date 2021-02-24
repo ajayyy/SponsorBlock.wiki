@@ -1,6 +1,6 @@
 Linus Tech Tips:
 
-https://www.youtube.com/watch?v=4YIkw7vBGyk (1:03:00)
+https://www.youtube.com/watch?v=4YIkw7vBGyk&t=3778 (1:03:00)
 
 
 Internet Comment Etiquette with Erik:
