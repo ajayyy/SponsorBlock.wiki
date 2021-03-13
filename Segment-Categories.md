@@ -16,7 +16,7 @@ When there is a short reminder to like, subscribe or follow them in the middle o
 Similar to "sponsor" except for unpaid or self promotion. This includes sections about merchandise, donations, or information about who they collaborated with.
 
 **Music: Non-Music Section**
-Only for use in music videos. This includes introductions or outros in music videos.
+Only for use in music videos. This only should be used for sections of music videos that aren't already covered by another category
 
 > If the interval without music is eligible for any other category, choose it instead. However, if a category other than “non-music” could be used, but wouldn’t cover the part without the music entirely, use “non-music.”
 >
