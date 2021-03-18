@@ -28,3 +28,5 @@ Maniac Geek (French): https://www.youtube.com/watch?v=mkvX0Wpj98Y
 ***
 
 #### Articles
+
+https://appkosmos.de/apps/sponsorblock/
