@@ -34,6 +34,10 @@ MPV is a command line video player. This is a fully-featured port of SponsorBloc
 
 MPV is a command line video player. This is a more simple SponsorBlock plugin. There are no other functions in this other than the skipping segments.
 
+[SponsorBlock_MPV_Local](https://github.com/asakura42/sponsorblock-mpv-local) by [@asakura42](https://github.com/asakura42)
+
+Fork of MPV_SponsorBlock_Minimal that uses csv.
+
 --------------------------------------
 
 #### [Kodi](https://kodi.tv/):
@@ -77,6 +81,12 @@ Safari now supports WebExtensions, but they must be run through a converter and 
 [iSponsorBlock](https://github.com/Galactic-Dev/iSponsorBlock) by [@Galactic-Dev](https://github.com/iSponsorBlock).
 
 A jailbreak tweak that implements SponsorBlock in the official YouTube app on iOS.
+
+--------------------------------------
+
+#### Sailfish OS:
+
+[Microtube](https://openrepos.net/content/mistermagister/microtube)
 
 --------------------------------------
 
