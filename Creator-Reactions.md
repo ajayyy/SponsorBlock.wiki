@@ -19,6 +19,8 @@ Crane Reviews: https://www.youtube.com/watch?v=TejQbCs7duo
 
 Erich Nahum: https://www.youtube.com/watch?v=M1WuBS8G16w
 
+Mental Outlaw: https://www.youtube.com/watch?v=N66CmWhgrO4&t=50s
+
 Koshy George: https://www.youtube.com/watch?v=rJ5EQ-KtpdA
 
 UsefulVid: https://www.youtube.com/watch?v=QkDyaR_mOrg (German: https://www.youtube.com/watch?v=MqHw7b6Lm1c)
