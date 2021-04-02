@@ -15,6 +15,8 @@ Database Mirror (5 min update time, provided by Lartza): https://sb.ltn.fi/datab
 Slim Database Mirror (5 min update time, provided by Lartza): https://sb.ltn.fi/database_slim.db
 
 <sub>[Database Dump](https://sponsor.ajay.app/database.db) | [Webhook Docs](https://github.com/ajayyy/SponsorBlock/wiki/Webhooks)</sub>
+
+**Libraries**: [NPM](https://www.npmjs.com/package/sponsorblock-api)
 ________________________________________________________________________________
 
 ##### **GET** `/api/skipSegments`
