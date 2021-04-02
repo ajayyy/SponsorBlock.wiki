@@ -14,7 +14,7 @@ _Experiemental_
 
 * [Firefox Nightly](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
 
-Support is still very experimental due to the browser not supporting all the extension features that are used. Expect it to break.
+Support is still very experimental due to the browser not supporting all the extension features that are used. Expect it to break and expect bug reports to be ignored for now.
 
 To try it, you must add the [SponsorBlock extension](https://addons.mozilla.org/en/firefox/addon/sponsorblock/) to a custom addon collection (for own, free AMO Account required or use any public collection that have already included it) and using this to install the extension. 
 
