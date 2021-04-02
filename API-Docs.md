@@ -5,7 +5,9 @@ The API and database follow [this license](https://github.com/ajayyy/SponsorBloc
 Public API available at https://sponsor.ajay.app.
 <br/><sub>While this is a free unlimited use API, please don't abuse it. I have limited resources.</sub>
 
-Database download: https://sponsor.ajay.app/database.db
+Database download: https://sponsor.ajay.app/database
+
+**Libraries**: [NPM](https://www.npmjs.com/package/sponsorblock-api)
 ________________________________________________________________________________
 
 Online Database Explorer (By Lartza): https://sb.ltn.fi/
@@ -14,9 +16,7 @@ Database Mirror (5 min update time, provided by Lartza): https://sb.ltn.fi/datab
 
 Slim Database Mirror (5 min update time, provided by Lartza): https://sb.ltn.fi/database_slim.db
 
-<sub>[Database Dump](https://sponsor.ajay.app/database.db) | [Webhook Docs](https://github.com/ajayyy/SponsorBlock/wiki/Webhooks)</sub>
-
-**Libraries**: [NPM](https://www.npmjs.com/package/sponsorblock-api)
+<sub>[Database Dump](https://sponsor.ajay.app/database) | [Webhook Docs](https://github.com/ajayyy/SponsorBlock/wiki/Webhooks)</sub>
 ________________________________________________________________________________
 
 ##### **GET** `/api/skipSegments`
