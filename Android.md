@@ -9,7 +9,7 @@ This can be used with a a chromium browser that supports extensions such as
 
 Then, download the normal extension for your chosen browser.
 
-Note: The latest version of Firefox for Android doesn't support SponsorBlock.
+Note: The latest version of Firefox for Android doesn't support SponsorBlock, only the Nightly Version linked above. If you add the [SponsorBlock extension](https://addons.mozilla.org/de/firefox/addon/sponsorblock/) to a custom addon collection (for own, free AMO Account required or use any public that have it included) and using this to install the extension. 
 
 **3rd-Party:**
 
