@@ -2,7 +2,10 @@
 
 SponsorBlock supports https://m.youtube.com
 
-This can be used with a a chromium browser that supports extensions such as [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser) <sub>or [Yandex Browser](https://play.google.com/store/apps/details?id=com.yandex.browser)</sub>
+This can be used with a a chromium browser that supports extensions such as 
+* [Firefox (currently only Nightly)](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
+* [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser) 
+* [Yandex Browser](https://play.google.com/store/apps/details?id=com.yandex.browser)
 
 Then, download the normal extension for your chosen browser.
 
