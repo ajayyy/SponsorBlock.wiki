@@ -3,13 +3,20 @@
 SponsorBlock supports https://m.youtube.com
 
 This can be used with a a chromium browser that supports extensions such as 
-* [Firefox (currently only Nightly)](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
 * [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser) 
 * [Yandex Browser](https://play.google.com/store/apps/details?id=com.yandex.browser)
 
 Then, download the normal extension for your chosen browser.
 
-Note: The latest version of Firefox for Android doesn't support SponsorBlock, only the Nightly Version linked above. If you add the [SponsorBlock extension](https://addons.mozilla.org/de/firefox/addon/sponsorblock/) to a custom addon collection (for own, free AMO Account required or use any public that have it included) and using this to install the extension. 
+Note: The latest version of Firefox for Android doesn't support SponsorBlock.
+
+_Experiemental_
+
+* [Firefox Nightly](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
+
+Support is still very experimental due to the browser not supporting all the extension features that are used. Expect it to break.
+
+To try it, you must add the [SponsorBlock extension](https://addons.mozilla.org/en/firefox/addon/sponsorblock/) to a custom addon collection (for own, free AMO Account required or use any public collection that have already included it) and using this to install the extension. 
 
 **3rd-Party:**
 
