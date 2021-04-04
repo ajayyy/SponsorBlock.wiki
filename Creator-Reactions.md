@@ -19,7 +19,9 @@ Crane Reviews: https://www.youtube.com/watch?v=TejQbCs7duo
 
 Erich Nahum: https://www.youtube.com/watch?v=M1WuBS8G16w
 
-Mental Outlaw: https://www.youtube.com/watch?v=N66CmWhgrO4&t=50s
+Mental Outlaw (Top x): https://www.youtube.com/watch?v=N66CmWhgrO4&t=50s
+
+Chinemerem Chigbo (Top x): https://www.youtube.com/watch?v=fzt7bGjxBC0&t=645s
 
 Koshy George: https://www.youtube.com/watch?v=rJ5EQ-KtpdA
 
