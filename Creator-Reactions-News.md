@@ -19,6 +19,8 @@ Crane Reviews: https://www.youtube.com/watch?v=TejQbCs7duo
 
 Erich Nahum: https://www.youtube.com/watch?v=M1WuBS8G16w
 
+ASSIDUO: https://www.youtube.com/watch?v=y6f9p6Cz5ZE
+
 Mental Outlaw (Top x): https://www.youtube.com/watch?v=N66CmWhgrO4&t=50s
 
 Chinemerem Chigbo (Top x): https://www.youtube.com/watch?v=fzt7bGjxBC0&t=645s
