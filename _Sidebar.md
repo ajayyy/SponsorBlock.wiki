@@ -9,8 +9,8 @@
 - [Guidelines](Guidelines)
 - [FAQ](FAQ)
 - [Segment Categories](Segment-Categories)
-- [Creator-Reactions-and-Articles](Creator-Reactions-and-Articles)
-- [Dataset-Uses](Dataset-Uses)
+- [Creator Reactions and Articles](Creator-Reactions-and-Articles)
+- [Dataset Uses](Dataset-Uses)
 
 #### For Developers
 - [API Docs](API-Docs)
