@@ -1,0 +1,1 @@
+Moved to https://github.com/ajayyy/SponsorBlock/wiki/Creator-Reactions-News
