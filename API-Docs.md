@@ -132,7 +132,7 @@ ________________________________________________________________________________
 404: Not Found
 __________________________________________________________________
 
-##### **POST** <sup>or ##### **GET** (legacy)</sup> `/api/voteOnSponsorTime`
+##### **POST** <sup>or **GET** (legacy)</sup> `/api/voteOnSponsorTime`
 
 **Input: Normal Vote** (URL Parameters):
 ```js
@@ -169,7 +169,7 @@ OR
 
 __________________________________________________________________
 
-##### **POST** <sup>or ##### **GET** (legacy)</sup> `/api/viewedVideoSponsorTime`
+##### **POST** <sup>or **GET** (legacy)</sup> `/api/viewedVideoSponsorTime`
 
 **Input** (URL Parameters):
 ```js
