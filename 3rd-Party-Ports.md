@@ -100,6 +100,8 @@ Fork of yt-dl that uses a fork of SponSkrub to remove sponsors and/or other cate
 
 SponSkrub allows you to automatically either cut out sponsors and other segments by category or to mark them as chapters automatically, it includes a wrapper application for youtube-dl. Prebuilt releases are available for x86_64 Linux.
 
+[youtube-dl-plex](https://git.zeyel.net/open/youtube-dl-plex/)
+
 ## Other API Uses
 
 
