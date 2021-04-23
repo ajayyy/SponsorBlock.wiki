@@ -165,7 +165,7 @@ OR
 
 400: Bad Request (Your inputs are wrong/impossible)
 
-405: Duplicate
+403: Reason given in request (moderation)
 
 __________________________________________________________________
 
