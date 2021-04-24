@@ -34,7 +34,7 @@ MPV is a command line video player. This is a fully-featured port of SponsorBloc
 
 MPV is a command line video player. This is a more simple SponsorBlock plugin. There are no other functions in this other than the skipping segments.
 
-[SponsorBlock_MPV_Local](https://github.com/asakura42/sponsorblock-mpv-local) by [@asakura42](https://github.com/asakura42)
+[SponsorBlock_MPV_Minimal_Local](https://github.com/asakura42/sponsorblock-mpv-local) by [@asakura42](https://github.com/asakura42)
 
 Fork of MPV_SponsorBlock_Minimal that uses csv.
 
