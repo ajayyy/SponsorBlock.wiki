@@ -50,7 +50,9 @@ Kodi is open source home theater software. This plugin uses the YouTube plugin.
 
 #### Chromecast:
 
+[Castblock Crystal](https://github.com/erdnaxeli/castblock) by [@erdnaxeli](https://github.com/erdnaxeli)
 
+Similar to the other utilities listed, but written in Crystal. Inspired by CastBlock but written from scratch to avoid some of its pitfalls.
 
 [SponsorBlockCast](https://github.com/nichobi/sponsorblockcast) by [@nichobi](https://github.com/nichobi)
 
@@ -59,10 +61,6 @@ A CLI utility that will automatically detect all Chromecasts on the LAN, keep tr
 [Castblock PHP](https://github.com/willemstuursma/castblock-php) by [@willemstuursma](https://github.com/willemstuursma)
 
 Similar to the other utilities listed, but written in PHP. Inspired by CastBlock but written from scratch to avoid some of its pitfalls.
-
-[Castblock Crystal](https://github.com/erdnaxeli/castblock) by [@erdnaxeli](https://github.com/erdnaxeli)
-
-Similar to the other utilities listed, but written in Crystal. Inspired by CastBlock but written from scratch to avoid some of its pitfalls.
 
 [CastBlock (The original)](https://github.com/stephen304/castblock) by [@stephen304](https://github.com/stephen304)
 
