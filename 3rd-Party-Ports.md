@@ -91,6 +91,13 @@ A jailbreak tweak that implements SponsorBlock in the official YouTube app on iO
 #### Sailfish OS:
 
 [Microtube](https://openrepos.net/content/mistermagister/microtube)
+--------------------------------------
+
+#### Desktop:
+
+[FreeTube](https://freetubeapp.io/)
+
+3rd-part desktop YouTube client focused on privacy.
 
 --------------------------------------
 
