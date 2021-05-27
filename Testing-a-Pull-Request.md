@@ -14,7 +14,7 @@ Then, scroll down and download one of the artifacts:
 
 ### Chromium
 
-https://github.com/ajayyy/SponsorBlock/wiki/Chromium-Unpacked-Install
+[See dedicated page](Chromium-Unpacked-Install)
 
 ### Firefox
 
