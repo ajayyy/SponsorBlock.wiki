@@ -3,6 +3,7 @@
 - [Android](Android)
 - [Edge](Edge)
 - [Opera](Opera)
+- [Testing a Pull Request](Testing-a-Pull-Request)
 - [Chromium Unpacked Install](Chromium-Unpacked-Install)
 
 #### Information
