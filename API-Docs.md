@@ -418,7 +418,7 @@ These can only be called by the users added to the VIP table.
 
 __________________________________________________________________
 
-##### **POST** `/api/noSegments`
+##### **POST** `/api/lockCategories` (`/api/noSegments` deprecated)  
 
 Will block new segment submissions of the specified category on that video.
 
@@ -435,6 +435,34 @@ Will block new segment submissions of the specified category on that video.
 ```js
 {
   Nothing (status code 200)
+}
+```
+
+**Error codes**:
+
+400: Bad Request (Your inputs are wrong/impossible)
+
+403: Unauthorized (You are not a VIP)
+
+__________________________________________________________________
+
+##### **DELETE** `/api/lockCategories` (`/api/noSegments` deprecated)  
+
+Will block new segment submissions of the specified category on that video.
+
+**Input** (Request Body):
+```js
+{
+  videoID: string,
+  userID: string,
+  categories: string[]
+}
+```
+
+**Response**:
+```js
+{
+  message: "Removed lock categories entrys for video {videoID}"
 }
 ```
 
