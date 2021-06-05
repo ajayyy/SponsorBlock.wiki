@@ -99,6 +99,10 @@ A jailbreak tweak that implements SponsorBlock in the official YouTube app on iO
 
 3rd-part desktop YouTube client focused on privacy.
 
+[th-ch/youtube-music](https://github.com/th-ch/youtube-music)
+
+Desktop player for YouTube music.
+
 --------------------------------------
 
 #### Downloaded YouTube Videos:
