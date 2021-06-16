@@ -213,10 +213,13 @@ __________________________________________________________________
   userName: string,
   minutesSaved: float,
   segmentCount: int,
+  ignoredSegmentCount: int,
   viewCount: int,
+  ignoredViewCount: int,
   warnings: int,
   reputation: float,
   vip: boolean,
+  lastSegmentID: string
 }
 ```
 
@@ -389,6 +392,45 @@ __________________________________________________________________
 **Error codes**:
 
 None
+__________________________________________________________________
+
+##### **GET** `/api/segmentInfo`
+
+**Input**:
+```js
+{
+  UUID: string, // Can be used instead of UUIDs
+  UUIDs: string[] // Can be used instead of UUID. Maximum 10 entries. Will look like ["a...0", "b...1"]
+}
+```
+
+**Response**:
+```js
+[{ // Array of this object
+  videoID: string,
+  startTime: float,
+  endTime: fload,
+  votes: int,
+  locked: int,
+  UUID: string,
+  userID: string,
+  timeSubmitted: int,
+  views: int,
+  category: string,
+  service: string,
+  videoDuration: int,
+  hidden: int,
+  reputation: int,
+  shadowHidden: int
+}]
+```
+
+**Error codes**:
+
+400: Bad Request (Your inputs are wrong/impossible)
+
+404: Not Found
+
 __________________________________________________________________
 
 ### VIP Calls
