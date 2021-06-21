@@ -11,3 +11,7 @@ Users are encouraged to **downvote** and **avoid making** segments with the foll
 5. **Skipping it would detract from the viewer experience**
    * Don't cut what is merely visual and occurs during actual content.
    * If it's way too short (less than 2 seconds) ***and*** introduces awkward transitions, prefer against doing it.
+
+#### Category Descriptions
+
+See https://github.com/ajayyy/SponsorBlock/wiki/Segment-Categories for the descriptions for each category and see the [FAQ](FAQ) for more information.
