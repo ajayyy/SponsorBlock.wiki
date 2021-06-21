@@ -1,10 +1,11 @@
 ### Category
 
 `sponsor`
-`intro`
-`outro`
 `selfpromo`
 `interaction`
+`intro`
+`outro`
+`preview`
 `music_offtopic`
 
 ### Service
