@@ -1,6 +1,7 @@
 #### Downloads
 - [3rd Party Ports](3rd-Party-Ports)
 - [Android](Android)
+- [Safari](Safari)
 - [Edge](Edge)
 - [Opera](Opera)
 - [Testing a Pull Request](Testing-a-Pull-Request)
