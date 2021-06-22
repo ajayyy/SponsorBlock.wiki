@@ -137,6 +137,8 @@ For uses of the direct dataset, such as in neural networks, see https://github.c
 
 [Spidey](https://github.com/caneleex/Spidey) Discord music bot that skips non music sections.
 
+[Auto-Editor](https://github.com/WyattBlue/auto-editor) Command line application for automatically editing video and audio by analyzing where sections are silent and cutting them up
+
 [YADMB](https://github.com/TheTipo01/YADMB) Yet Another Discord Music Bot
 
 [Music Box](https://github.com/borisliao/mbox) Discord bot
