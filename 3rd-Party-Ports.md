@@ -135,9 +135,13 @@ For uses of the direct dataset, such as in neural networks, see https://github.c
 
 ### Other
 
+[yt-time-left](https://github.com/Nawot/yt-time-left) Browser extension that adds an indicator of time left to end video on YouTube
+
 [Spidey](https://github.com/caneleex/Spidey) Discord music bot that skips non music sections.
 
 [Auto-Editor](https://github.com/WyattBlue/auto-editor) Command line application for automatically editing video and audio by analyzing where sections are silent and cutting them up
+
+[NoVoicePlease](https://github.com/Myzel394/NoVoicePlease-server) Discord bot
 
 [YADMB](https://github.com/TheTipo01/YADMB) Yet Another Discord Music Bot
 
