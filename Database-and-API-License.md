@@ -4,4 +4,4 @@ The API and database follow [CC BY-NC-SA 4.0](https://creativecommons.org/licens
 
 If you need to use the database or API in a way that violates this license, contact me with your reason and I may grant you access under a different license.
 
-Database Download (Sqlite file): https://sponsor.ajay.app/database.db
+Database Download: https://sponsor.ajay.app/database
