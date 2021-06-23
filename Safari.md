@@ -34,3 +34,10 @@ To develop without a certificate, tell Safari to load unsigned extensions using 
 - Find your new extension in the list on the left, and enable it by selecting the checkbox.
 
 
+## Publishing
+
+1. Set Bundle identifier, version number, and build number for both targets (extension one must be different)
+![image](https://user-images.githubusercontent.com/12688112/123026934-0283ea00-d3ab-11eb-8a07-8b2536abb9e2.png)
+2. Set App category in main target
+3. Edit `extensionBundleIdentifier` to the extension package name.
+
