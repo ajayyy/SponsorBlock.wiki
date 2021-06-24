@@ -1,6 +1,6 @@
 ## App Store
 
-Coming Soon
+[Coming Soon](https://apps.apple.com/us/app/sponsorblock-for-youtube/id1573461917)
 
 ## Build it yourself
 
