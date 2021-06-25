@@ -8,7 +8,7 @@ This can be used with [Firefox Nightly](https://play.google.com/store/apps/detai
 
 To try it on Firefox, you must add the [SponsorBlock add-on](https://addons.mozilla.org/en/firefox/addon/sponsorblock/) to a [custom add-on collection](https://www.ghacks.net/2020/10/01/you-can-now-install-any-add-on-in-firefox-nightly-for-android-but-it-is-complicated/) and using this to install the extension. 
 
-To try it on Kiwi Browser or Yandex Browser, download the normal extension for Chrome.
+To try it on a chromium browser, download the normal extension for Chrome.
 
 **3rd-Party:**
 
