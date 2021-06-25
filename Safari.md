@@ -1,8 +1,8 @@
-## App Store
+## App Store (Paid)
 
-[Coming Soon](https://apps.apple.com/us/app/sponsorblock-for-youtube/id1573461917)
+[Download here](https://apps.apple.com/us/app/sponsorblock-for-youtube/id1573461917)
 
-## Build it yourself
+## Build it yourself (Free)
 
 Prerequisite: Install Xcode
 
