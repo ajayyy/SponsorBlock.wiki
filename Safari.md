@@ -2,6 +2,8 @@
 
 [Download here](https://apps.apple.com/us/app/sponsorblock-for-youtube/id1573461917)
 
+Source code: https://github.com/ajayyy/SponsorBlockSafari
+
 ## Build it yourself (Free)
 
 Prerequisite: Install Xcode
