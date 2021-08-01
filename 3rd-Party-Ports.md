@@ -106,6 +106,8 @@ Desktop player for YouTube music.
 
 #### Downloaded YouTube Videos:
 
+[Tartube](https://github.com/axcore/tartube) GUI for yt-dl and yt-dlp
+
 [yt-dlp](https://github.com/pukkandan/yt-dlp#sponskrub-sponsorblock-options) by [@pukkandan](https://github.com/pukkandan) and others
 
 Fork of yt-dl that uses a fork of SponSkrub to remove sponsors and/or other categories from your downloaded videos automatically.
