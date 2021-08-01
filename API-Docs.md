@@ -99,7 +99,7 @@ __________________________________________________________________
   endTime: float,
   category: string,
   userID: string, //This should be a randomly generated UUID stored locally (not the public one)
-  userAgent: string, // Name of Client or Bot/v1.1.2 
+  userAgent: string, // "Name of Client" or "[BOT] Name of Bot"
 
   service: string, // Optional, default is 'YouTube'. See https://github.com/ajayyy/SponsorBlock/wiki/Types#service
   videoDuration: float, // Optional, duration of video, will attempt to retrieve from the YouTube API if missing (to be used to determine when a submission is out of date)
@@ -111,7 +111,7 @@ __________________________________________________________________
 {
   videoID: string,
   userID: string, // This should be a randomly generated UUID stored locally (not the public one)
-  userAgent: string, // Name of Client or Bot/v1.1.2 
+  userAgent: string, // "Name of Client" or "[BOT] Name of Bot"
 
   service: string, // Optional, default is 'YouTube'. See https://github.com/ajayyy/SponsorBlock/wiki/Types#service
   videoDuration: float, // Optional, duration of video, will attempt to retrieve from the YouTube API if missing (to be used to determine when a submission is out of date)
