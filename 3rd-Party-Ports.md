@@ -106,7 +106,7 @@ Desktop player for YouTube music.
 
 #### Downloaded YouTube Videos:
 
-[Tartube](https://github.com/axcore/tartube) GUI for yt-dl and yt-dlp
+[Tartube](https://github.com/axcore/tartube) GUI for yt-dl and yt-dlp. Can download videos with [segments cut out](https://github.com/axcore/tartube#627-video-slices).
 
 [yt-dlp](https://github.com/pukkandan/yt-dlp#sponskrub-sponsorblock-options) by [@pukkandan](https://github.com/pukkandan) and others
 
