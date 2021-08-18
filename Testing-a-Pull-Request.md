@@ -10,6 +10,8 @@ Then, scroll down and download one of the artifacts:
 
 ![image](https://user-images.githubusercontent.com/12688112/119750774-f8340600-be67-11eb-9361-1e81038479e4.png)
 
+**Theses links won't work unless you are signed into GitHub**
+
 # Installing
 
 ### Chromium
