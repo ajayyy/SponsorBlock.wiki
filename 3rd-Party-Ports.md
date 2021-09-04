@@ -106,11 +106,12 @@ Desktop player for YouTube music.
 
 #### Downloaded YouTube Videos:
 
+[yt-dlp](https://github.com/yt-dlp/yt-dlp#sponsorblock-options) by [@pukkandan](https://github.com/pukkandan) and others
+
+Most active fork of yt-dl. Can remove sponsors and/or other categories from your downloaded videos automatically without reencoding or mark them as chapters.
+
 [Tartube](https://github.com/axcore/tartube) GUI for yt-dl and yt-dlp. Can download videos with [segments cut out](https://github.com/axcore/tartube#627-video-slices).
 
-[yt-dlp](https://github.com/pukkandan/yt-dlp#sponskrub-sponsorblock-options) by [@pukkandan](https://github.com/pukkandan) and others
-
-Fork of yt-dl that uses a fork of SponSkrub to remove sponsors and/or other categories from your downloaded videos automatically.
 
 [SponSkrub](https://github.com/faissaloo/SponSkrub) by [@faissaloo](https://github.com/faissaloo)
 
