@@ -149,3 +149,5 @@ For uses of the direct dataset, such as in neural networks, see https://github.c
 [Music Box](https://github.com/borisliao/mbox) Discord bot
 
 [tgAudioBot](https://github.com/infinityofspace/tgAudioBot) A telegram bot that downloads the audio from sent media. It cuts out sponsors from the audio by default.
+
+[insomnia-bot](https://github.com/evanc577/insomnia-bot) Discord music bot
