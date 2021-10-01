@@ -6,6 +6,7 @@ https://www.youtube.com/watch?v=4YIkw7vBGyk&t=3778 (1:03:00)
 Internet Comment Etiquette with Erik:
 
 https://www.youtube.com/watch?v=kF0ETMQ-DDs&t=478 (7:58)
+https://www.youtube.com/watch?v=4SoTx8yZk0k&start=694 (11:34)
 
 _____________________________
 
