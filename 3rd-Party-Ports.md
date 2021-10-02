@@ -130,6 +130,8 @@ SponSkrub allows you to automatically either cut out sponsors and other segments
 
 [yt-local](https://github.com/user234683/youtube-local)
 
+[Vvvideo](https://github.com/pink-eye/Vvvideo)
+
 ### Dataset Uses
 
 For uses of the direct dataset, such as in neural networks, see https://github.com/ajayyy/SponsorBlock/wiki/Dataset-Uses
@@ -151,3 +153,5 @@ For uses of the direct dataset, such as in neural networks, see https://github.c
 [tgAudioBot](https://github.com/infinityofspace/tgAudioBot) A telegram bot that downloads the audio from sent media. It cuts out sponsors from the audio by default.
 
 [insomnia-bot](https://github.com/evanc577/insomnia-bot) Discord music bot
+
+[kimlsong](https://github.com/Sxxov/kimlesong)
