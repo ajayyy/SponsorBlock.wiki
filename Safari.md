@@ -2,7 +2,7 @@ This works on both iOS and macOS
 
 ## App Store (Paid)
 
-[Download here](https://apps.apple.com/us/app/sponsorblock-for-youtube/id1573461917)
+[Download here](https://apps.apple.com/ca/app/sponsorblock-for-youtube/id1573461917)
 
 Source code: https://github.com/ajayyy/SponsorBlockSafari
 
