@@ -1,3 +1,5 @@
+This works on both iOS and macOS
+
 ## App Store (Paid)
 
 [Download here](https://apps.apple.com/us/app/sponsorblock-for-youtube/id1573461917)
