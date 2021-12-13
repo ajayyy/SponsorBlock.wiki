@@ -62,7 +62,7 @@ A CLI utility that will automatically detect all Chromecasts on the LAN, keep tr
 
 Similar to the other utilities listed, but written in PHP. Inspired by CastBlock but written from scratch to avoid some of its pitfalls.
 
-[CastBlock (The original)](https://github.com/stephen304/castblock) by [@stephen304](https://github.com/stephen304)
+[CastBlock (The original)](https://github.com/stephen304/castblock-legacy) by [@stephen304](https://github.com/stephen304)
 
 The original one. Has some reported issues with CPU usage. A CLI utility that will automatically detect all Chromecasts on the LAN, keep track of what's playing, and automatically skip sponsors using the SponsorBlock API.
 
