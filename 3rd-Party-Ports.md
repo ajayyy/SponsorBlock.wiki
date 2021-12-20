@@ -157,3 +157,5 @@ For uses of the direct dataset, such as in neural networks, see https://github.c
 [insomnia-bot](https://github.com/evanc577/insomnia-bot) Discord music bot
 
 [kimlsong](https://github.com/Sxxov/kimlesong)
+
+[Lavalink SponsorBlock Plugin](https://github.com/TopiSenpai/sponsorblock-plugin)
