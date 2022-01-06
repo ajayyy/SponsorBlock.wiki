@@ -20,7 +20,7 @@ Support can be enabled in the settings. Close to feature parity with the extensi
 
 [SmartTubeNext](https://github.com/yuliskov/SmartTubeNext/) by [@yuliskov](https://github.com/yuliskov/)
 
-Third party TV interface for YouTube. Does not highlight seek bar.
+Third party TV interface for YouTube. Supports auto skip, manual skip and seek bar highlighting.
 
 --------------------------------------
 
