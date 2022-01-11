@@ -132,6 +132,8 @@ SponSkrub allows you to automatically either cut out sponsors and other segments
 
 [Vvvideo](https://github.com/pink-eye/Vvvideo)
 
+[resync](https://github.com/resync-tv/resync) Watch videos with your friends
+
 ### Dataset Uses
 
 For uses of the direct dataset, such as in neural networks, see https://github.com/ajayyy/SponsorBlock/wiki/Dataset-Uses
