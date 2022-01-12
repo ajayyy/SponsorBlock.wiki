@@ -12,4 +12,6 @@ SponsorBlock can be used on the official app using [iSponsorBlock](https://githu
 
 Sideload:
 
-There are some people who have made pre-packaged IPAs with iSponsorBlock pre-installed such as uYouPlus and CercubePlus. Since these involve downloading a patched version of closed-source software, you should be wary before doing things like signing into an account.
+uYouPlus us a pre-packaged IPA with iSponsorBlock and other tweaks pre-installed.
+
+Since these involve downloading a patched version of closed-source software, you should be wary before doing things like signing into an account.
