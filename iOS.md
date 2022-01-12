@@ -14,4 +14,4 @@ Sideload:
 
 uYouPlus us a pre-packaged IPA with iSponsorBlock and other tweaks pre-installed.
 
-Since these involve downloading a patched version of closed-source software, you should be wary before doing things like signing into an account.
+Since this involves downloading a patched version of closed-source software, you should be wary before doing things like signing into an account.
