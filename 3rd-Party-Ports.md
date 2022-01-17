@@ -24,6 +24,14 @@ Third party TV interface for YouTube. Supports auto skip, manual skip and seek b
 
 --------------------------------------
 
+#### Apple TV:
+
+[iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) by [@dmunozv04](https://github.com/dmunozv04/)
+
+Skips sponsors on Apple TV's that are on your local network.
+
+--------------------------------------
+
 #### [MPV Media Player](https://mpv.io/):
 
 [MPV_SponsorBlock](https://github.com/po5/mpv_sponsorblock) by [@po5](https://github.com/po5)
