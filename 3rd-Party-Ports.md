@@ -24,14 +24,6 @@ Third party TV interface for YouTube. Supports auto skip, manual skip and seek b
 
 --------------------------------------
 
-#### Apple TV:
-
-[iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) by [@dmunozv04](https://github.com/dmunozv04/)
-
-Skips sponsors on Apple TV's that are on your local network.
-
---------------------------------------
-
 #### [MPV Media Player](https://mpv.io/):
 
 [MPV_SponsorBlock](https://github.com/po5/mpv_sponsorblock) by [@po5](https://github.com/po5)
@@ -77,6 +69,14 @@ The original one. Has some reported issues with CPU usage. A CLI utility that wi
 [Chromecast-SponsorBlock](https://github.com/chromecast-sponsorblock/chromecast-sponsorblock)
 
 A CLI utility written in JS that will automatically detect all Chromecasts on the LAN, keep track of what's playing, and automatically skip sponsors using the SponsorBlock API inspired by CastBlock but built from the ground up for high performance and low cpu and memory usage.
+
+--------------------------------------
+
+#### Apple TV:
+
+[iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) by [@dmunozv04](https://github.com/dmunozv04/)
+
+Skips sponsors on Apple TV's that are on your local network.
 
 --------------------------------------
 
