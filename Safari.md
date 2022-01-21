@@ -10,7 +10,7 @@ Source code: https://github.com/ajayyy/SponsorBlockSafari
 
 Prerequisite: Install Xcode
 
-1. Either download `ChromeExtension.zip` from [the latest release](https://github.com/ajayyy/SponsorBlock/releases/latest) or follow the [build instructions](https://github.com/ajayyy/SponsorBlock#building) in the readme.
+1. Either download `SafariExtension.zip` from [the latest release](https://github.com/ajayyy/SponsorBlock/releases/latest) or follow the [build instructions](https://github.com/ajayyy/SponsorBlock#building) in the readme.
 
 2. [Convert the extension to a MacOS app](https://developer.apple.com/documentation/safariservices/safari_web_extensions/converting_a_web_extension_for_safari) using:
 
