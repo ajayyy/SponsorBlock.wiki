@@ -2,7 +2,7 @@ Linus Tech Tips:
 
 https://www.youtube.com/watch?v=4YIkw7vBGyk&t=3778 (1:03:00)
 
-https://www.youtube.com/watch?v=-znPFc-0VS8?t=6728 (1:52:08)
+https://www.youtube.com/watch?v=-znPFc-0VS8&t=6728 (1:52:08)
 
 
 Internet Comment Etiquette with Erik:
