@@ -171,3 +171,5 @@ For uses of the direct dataset, such as in neural networks, see https://github.c
 [kimlsong](https://github.com/Sxxov/kimlesong)
 
 [Lavalink SponsorBlock Plugin](https://github.com/TopiSenpai/sponsorblock-plugin)
+
+[MetaTube](https://github.com/JVT038/MetaTube)
