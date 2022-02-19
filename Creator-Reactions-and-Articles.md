@@ -12,7 +12,7 @@ https://www.youtube.com/watch?v=4SoTx8yZk0k&start=694 (11:34)
 
 Internet Shaquille:
 
-Poll: https://web.archive.org/web/*/https://www.youtube.com/post/Ugkx-fM2kcqNy7B3aUZEeZaVMczC_bmSImkN
+Poll: https://www.youtube.com/post/Ugkx-fM2kcqNy7B3aUZEeZaVMczC_bmSImkN
 
 _____________________________
 
