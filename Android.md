@@ -10,7 +10,7 @@ To try it on Firefox, you must add the [SponsorBlock add-on](https://addons.mozi
 - To create a new collection, you might need to use "Request desktop site" on the collection edit page to be able to see SponsorBlock. You also might need to remove mentions of "Android" in the URL
 - If you don't want to make your own collection, you can use mine:
 
-Connection Owner: 13499177
+Collection Owner: 13499177
 Collection Name: SponsorBlock
 
 To try it on a chromium browser, download the normal extension for Chrome.
