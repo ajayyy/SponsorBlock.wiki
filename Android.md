@@ -12,8 +12,6 @@ To try it on a chromium browser, download the normal extension for Chrome.
 
 **3rd-Party:**
 
-The latest version of [Vanced (Mod for Official YouTube App)](https://github.com/ajayyy/SponsorBlock/wiki/3rd-Party-Ports#android) supports SponsorBlock. Enable it in the settings.
-
 There is a [fork of NewPipe](https://github.com/polymorphicshade/NewPipe#newpipe-x-sponsorblock) that supports SponsorBlock. Enable it in settings.
 
 There are [Android TV apps](https://github.com/ajayyy/SponsorBlock/wiki/3rd-Party-Ports#android-tv) as well.
