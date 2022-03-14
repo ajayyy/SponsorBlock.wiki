@@ -8,6 +8,7 @@ This can be used with [Firefox Nightly](https://play.google.com/store/apps/detai
 To try it on Firefox, you must add the [SponsorBlock add-on](https://addons.mozilla.org/en/firefox/addon/sponsorblock/) to a [custom add-on collection](https://www.ghacks.net/2020/10/01/you-can-now-install-any-add-on-in-firefox-nightly-for-android-but-it-is-complicated/) and using this to install the extension. 
 
 - If you don't want to make your own collection, you can use mine:
+
 Connection Owner: 13499177
 Collection Name: SponsorBlock
 
