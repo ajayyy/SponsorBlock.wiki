@@ -12,6 +12,6 @@ SponsorBlock can be used on the official app using [iSponsorBlock](https://githu
 
 Sideload:
 
-uYouPlus us a pre-packaged IPA with iSponsorBlock and other tweaks pre-installed.
+uYouPlus is a pre-packaged IPA with iSponsorBlock and other tweaks pre-installed.
 
 Since this involves downloading a patched version of closed-source software, you should be wary before doing things like signing into an account.
