@@ -3,8 +3,7 @@
 SponsorBlock supports https://m.youtube.com
 
 This can be used with [Firefox Nightly](https://play.google.com/store/apps/details?id=org.mozilla.fenix) (Recommended), or with any chromium browser that supports extensions such as 
-* [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser) 
-* [Yandex Browser](https://play.google.com/store/apps/details?id=com.yandex.browser)
+* [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser)
 
 To try it on Firefox, you must add the [SponsorBlock add-on](https://addons.mozilla.org/en/firefox/addon/sponsorblock/) to a [custom add-on collection](https://www.ghacks.net/2020/10/01/you-can-now-install-any-add-on-in-firefox-nightly-for-android-but-it-is-complicated/) and using this to install the extension. 
 
