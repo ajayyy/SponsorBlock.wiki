@@ -8,12 +8,6 @@ These are not made or reviewed by me. Please send issues/feature requests to the
 
 NewPipe is a third-party Android App for YouTube. This fork supports skipping all categories, channel whitelisting and colour on the seekbar. This only supports auto skip, not manual skip.
 
-Vanced (Closed-Source Mod for Official YouTube App) <sup>[(Source of the SponsorBlock parts)](https://github.com/YTVanced/SponsorBlock)</sup> by [@JakubekWeg](https://github.com/JakubekWeg)
-
-<sup>(Not available on the Google Play Store)</sup>
-
-Support can be enabled in the settings. Close to feature parity with the extension. This is a closed-source app not made by me, so you might not want to sign into a Google account.
-
 --------------------------------------
 
 #### Android TV: 
