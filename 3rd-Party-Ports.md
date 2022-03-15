@@ -167,3 +167,7 @@ For uses of the direct dataset, such as in neural networks, see https://github.c
 [Lavalink SponsorBlock Plugin](https://github.com/TopiSenpai/sponsorblock-plugin)
 
 [MetaTube](https://github.com/JVT038/MetaTube)
+
+[YtStream](https://github.com/AyrA/YtStream)
+
+[SpotiDl](https://github.com/Rapougnac/SpotiDl)
