@@ -55,5 +55,6 @@ https://android.gadgethacks.com/how-to/skip-intros-end-screens-other-annoying-vi
 
 https://www.ghacks.net/2020/08/24/youtube-vanced-is-a-modded-version-of-youtube-that-adds-much-needed-features/
 https://securityboulevard.com/2021/03/is-your-browser-extension-a-botnet-backdoor/
+https://www.androidauthority.com/youtube-vanced-features-poll-results-3146023/
 
 Framasoft (peertube): https://twitter.com/framasoft/status/1508734529808252932
