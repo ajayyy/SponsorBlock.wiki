@@ -171,3 +171,5 @@ For uses of the direct dataset, such as in neural networks, see https://github.c
 [YtStream](https://github.com/AyrA/YtStream)
 
 [SpotiDl](https://github.com/Rapougnac/SpotiDl)
+
+[YMusic](https://ymusic.io) (Closed Source, music only)
