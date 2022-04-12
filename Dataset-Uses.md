@@ -26,3 +26,5 @@ With the power of machine learning!
 #### [ZachChuba](https://github.com/ZachChuba/SponsorBlock)
 
 Seems to be an ML detection based on transcripts
+
+#### [sharathbhargav/Youtube-sponsor](https://github.com/sharathbhargav/Youtube-sponsor)
