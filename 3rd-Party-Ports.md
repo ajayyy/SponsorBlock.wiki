@@ -86,6 +86,10 @@ Official port available [here](https://github.com/ajayyy/SponsorBlock/wiki/Safar
 
 A jailbreak tweak that implements SponsorBlock in the official YouTube app on iOS.
 
+[Reborn v3](https://old.reddit.com/r/jailbreak/comments/u6klzv/upcoming_youtube_reborn_v3_completely_rewritten/)
+
+Closed source tweak. Less features than iSponsorBlock
+
 --------------------------------------
 
 #### Sailfish OS:
