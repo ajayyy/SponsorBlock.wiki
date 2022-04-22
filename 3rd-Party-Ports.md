@@ -70,7 +70,11 @@ A CLI utility written in JS that will automatically detect all Chromecasts on th
 
 [iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) by [@dmunozv04](https://github.com/dmunozv04/)
 
-Skips sponsors on Apple TV's that are on your local network.
+Skips sponsors on Apple TVs that are on your local network.
+
+[SBRemote](https://github.com/bsharper/sbremote) by [@bsharper](https://github.com/bsharper/)
+
+Skips segments on paired Apple TVs.
 
 --------------------------------------
 
