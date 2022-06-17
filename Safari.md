@@ -40,6 +40,8 @@ To develop without a certificate, tell Safari to load unsigned extensions using 
 
 ## Publishing
 
+** You do not need to follow these steps to build it yourself, these are here for me or anyone else publishing to the AppStore **
+
 1. Set Bundle identifier, version number, and build number for both targets (extension one must be different)
 ![image](https://user-images.githubusercontent.com/12688112/123026934-0283ea00-d3ab-11eb-8a07-8b2536abb9e2.png)
 2. Set App category in main target
