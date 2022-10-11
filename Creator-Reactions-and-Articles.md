@@ -18,6 +18,8 @@ Poll: https://www.youtube.com/post/Ugkx-fM2kcqNy7B3aUZEeZaVMczC_bmSImkN
 
 Snazzy Labs reviewing Orion browser: https://www.youtube.com/watch?v=FxUk8gxzHI8&t=70s
 
+Techhut: https://youtu.be/7PjpEW9PN84?t=403
+
 _____________________________
 
 #### Informative Videos
