@@ -20,6 +20,8 @@ Snazzy Labs reviewing Orion browser: https://www.youtube.com/watch?v=FxUk8gxzHI8
 
 Techhut: https://youtu.be/7PjpEW9PN84?t=403
 
+Louis Rossmann mention: https://www.youtube.com/watch?v=aLW8WEwhg5w&lc=UgyGo3UJXkfAaEQEenR4AaABAg.9h5ovg8TvvX9h5qNtcKB8t
+
 _____________________________
 
 #### Informative Videos
