@@ -14,6 +14,8 @@ Internet Shaquille:
 
 Poll: https://www.youtube.com/post/Ugkx-fM2kcqNy7B3aUZEeZaVMczC_bmSImkN
 
+The Linux Experiment: https://youtu.be/t_vmXq_TbQ4?t=549
+
 ### Visible on screens
 
 Snazzy Labs reviewing Orion browser: https://www.youtube.com/watch?v=FxUk8gxzHI8&t=70s
