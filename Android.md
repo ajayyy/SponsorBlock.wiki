@@ -11,6 +11,7 @@ To try it on Firefox, you must add the [SponsorBlock add-on](https://addons.mozi
 - If you don't want to make your own collection, you can use mine:
 
 Collection Owner: 13499177
+
 Collection Name: SponsorBlock
 
 To try it on a chromium browser, download the normal extension for Chrome.
