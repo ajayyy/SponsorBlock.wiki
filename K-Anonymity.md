@@ -214,3 +214,13 @@ The client then gets a list of possible videos that have that prefix. This list 
 The client then gets back these 11 videos (in this case) and checks to see if the video it is looking for is in the list. If it is not, it treats it as not found. Since the list may, or may not contain the video, this makes it even more secure than a 1 / 11 chance.
 
 This system allows the client to be lightweight and always get the latest segments on every video while still ensuring the server cannot predict which videos they are watching.
+
+***
+
+Note: The extension also sends an anonymous request after segment is skipped to give you a "time saved" metric on your submissions. This can be disabled, and it is recommended to disable this setting if you want to fully prevent leaks. So, if you watch a video, and it does have segments, and you do skip a segment, then the server does get access the that segment ID, which is directly linked to the video.
+
+Why is K-anonymity still used then? Even with skip counting enabled, K-anonymity still helps with the following cases:
+- Unlisted videos with no segments (Since those are private to everyone who doesn't have access to the URL, leaking the video ID is not a good idea)
+- Videos with no segments you skip
+
+K-anonymity was originally developed as an optional feature but was enabled by default for the above reasons.
