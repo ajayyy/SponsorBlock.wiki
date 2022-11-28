@@ -20,5 +20,5 @@ To try it on a chromium browser, download the normal extension for Chrome.
 
 - There is a [fork of NewPipe](https://github.com/polymorphicshade/NewPipe#newpipe-x-sponsorblock) that supports SponsorBlock. Enable it in settings.
 - [SkyTube](https://github.com/SkyTubeTeam/SkyTube) has support for SponsorBlock
-- [LibreTube](https://github.com/libre-tube/LibreTube), an Android client for Piped
+- [LibreTube](https://github.com/libre-tube/LibreTube) is an Android client for Piped
 - There are [Android TV apps](https://github.com/ajayyy/SponsorBlock/wiki/3rd-Party-Ports#android-tv) as well.
