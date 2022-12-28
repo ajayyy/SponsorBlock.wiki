@@ -76,3 +76,5 @@ https://securityboulevard.com/2021/03/is-your-browser-extension-a-botnet-backdoo
 https://www.androidauthority.com/youtube-vanced-features-poll-results-3146023/
 
 Framasoft (peertube): https://twitter.com/framasoft/status/1508734529808252932
+
+Safety Third mention: https://www.youtube.com/watch?v=SFki7HM5alA 11:14
