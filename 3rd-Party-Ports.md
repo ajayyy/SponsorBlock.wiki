@@ -87,6 +87,13 @@ Skips sponsors on Apple TVs that are on your local network.
 [SBRemote](https://github.com/bsharper/sbremote) by [@bsharper](https://github.com/bsharper/)
 
 Skips segments on paired Apple TVs.
+--------------------------------------
+
+#### Roku:
+
+[Playlet](https://github.com/iBicha/playlet) by [@iBicha](https://github.com/iBicha)
+
+An unofficial, privacy driven, YouTube client for Roku 
 
 --------------------------------------
 
