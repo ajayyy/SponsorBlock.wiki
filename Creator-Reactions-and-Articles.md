@@ -4,6 +4,8 @@ https://www.youtube.com/watch?v=4YIkw7vBGyk&t=3778 (1:03:00)
 
 https://www.youtube.com/watch?v=-znPFc-0VS8&t=6728 (1:52:08)
 
+https://www.youtube.com/watch?v=CSOF8RFrihM&t=9151 (2:32:32)
+
 
 Internet Comment Etiquette with Erik:
 
