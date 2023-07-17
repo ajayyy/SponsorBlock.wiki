@@ -8,9 +8,17 @@ These are not made or reviewed by me. Please send issues/feature requests to the
 
 NewPipe is a third-party Android App for YouTube. This fork supports skipping all categories, channel whitelisting and colour on the seekbar. This only supports auto skip, not manual skip.
 
+[LibreTube](https://github.com/libre-tube/LibreTube)
+
+Piped Android client.
+
 [SkyTube](https://github.com/SkyTubeTeam/SkyTube)
 
 SkyTube is a third-party Android App for YouTube. This fork supports skipping all categories and colour on the seekbar. This only supports auto skip, not manual skip.
+
+[clipious](https://github.com/lamarios/clipious)
+
+Invidous Android client.
 
 --------------------------------------
 
@@ -105,6 +113,10 @@ Official port available [here](https://github.com/ajayyy/SponsorBlock/wiki/Safar
 
 #### iOS:
 
+[Yattee](https://github.com/yattee/yattee/releases)
+
+Invidious client
+
 [iSponsorBlock](https://github.com/Galactic-Dev/iSponsorBlock) by [@Galactic-Dev](https://github.com/iSponsorBlock).
 
 A jailbreak tweak that implements SponsorBlock in the official YouTube app on iOS.
@@ -112,6 +124,7 @@ A jailbreak tweak that implements SponsorBlock in the official YouTube app on iO
 [Reborn v3](https://old.reddit.com/r/jailbreak/comments/u6klzv/upcoming_youtube_reborn_v3_completely_rewritten/)
 
 Closed source tweak. Less features than iSponsorBlock
+
 
 --------------------------------------
 
@@ -130,6 +143,18 @@ Closed source tweak. Less features than iSponsorBlock
 [th-ch/youtube-music](https://github.com/th-ch/youtube-music)
 
 Desktop player for YouTube music.
+
+[nuclear](https://github.com/nukeop/nuclear/)
+
+Music player
+
+[Moosync](https://github.com/Moosync/Moosync)
+
+Music Player
+
+[Yatee](https://github.com/yattee/yattee/releases)
+
+macOS only. Invidious client.
 
 --------------------------------------
 
