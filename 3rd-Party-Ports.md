@@ -208,3 +208,5 @@ For uses of the direct dataset, such as in neural networks, see https://github.c
 [YMusic](https://ymusic.io) (Closed Source, music only)
 
 [yt-block](https://github.com/Glowman554/yt-block)
+
+[CreatorSpace](https://github.com/ryebreadgit/CreatorSpace) Content archiving system
