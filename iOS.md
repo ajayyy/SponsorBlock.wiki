@@ -6,6 +6,10 @@ https://github.com/ajayyy/SponsorBlock/wiki/Safari
 
 **3rd-Party:**
 
+App Store:
+
+[Yatee](https://apps.apple.com/app/yattee/id1595136629) is an open source Invidious-based 3rd-party YouTube client.
+
 Jailbreak:
 
 SponsorBlock can be used on the official app using [iSponsorBlock](https://github.com/Galactic-Dev/iSponsorBlock) by [@Galactic-Dev](https://github.com/iSponsorBlock).
