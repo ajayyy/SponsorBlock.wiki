@@ -32,8 +32,6 @@ Louis Rossmann mention: https://www.youtube.com/watch?v=aLW8WEwhg5w&lc=UgyGo3UJX
 
 Linus Tech Tips Employee Setup: https://youtu.be/VHByReaiJ4o?t=1227
 
-Underscore_: https://www.youtube.com/watch?v=ht_yTaAzdF0 (SponsorBlock dataset not used for final analysis, but discussed as one of the original ideas)
-
 _____________________________
 
 #### Informative Videos
