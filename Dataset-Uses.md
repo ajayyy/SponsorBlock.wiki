@@ -31,6 +31,8 @@ Seems to be an ML detection based on transcripts
 
 # Posts
 
+https://phiresky.github.io/youtube-sponsorship-stats/
+
 Underscore_: https://www.youtube.com/watch?v=ht_yTaAzdF0 (SponsorBlock dataset not used for final analysis, but discussed as one of the original ideas)
 
 Sylvqin: https://www.youtube.com/watch?v=cjSSxMksHVE Uses SponsorBlock data along with other data for analyzing sponsors on French YouTube
