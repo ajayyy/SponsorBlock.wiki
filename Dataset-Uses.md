@@ -28,3 +28,9 @@ With the power of machine learning!
 Seems to be an ML detection based on transcripts
 
 #### [sharathbhargav/Youtube-sponsor](https://github.com/sharathbhargav/Youtube-sponsor)
+
+# Posts
+
+Underscore_: https://www.youtube.com/watch?v=ht_yTaAzdF0 (SponsorBlock dataset not used for final analysis, but discussed as one of the original ideas)
+
+Sylvqin: https://www.youtube.com/watch?v=cjSSxMksHVE Uses SponsorBlock data along with other data for analyzing sponsors on French YouTube
