@@ -177,6 +177,8 @@ SponSkrub allows you to automatically either cut out sponsors and other segments
 
 [youtube-dl-plex](https://git.zeyel.net/open/youtube-dl-plex/) by [zeyel](https://zeyel.net/)
 
+[Parabolic](https://github.com/NickvisionApps/Parabolic)
+
 ***
 
 #### Web Browsers:
