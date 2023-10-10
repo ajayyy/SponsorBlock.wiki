@@ -32,6 +32,8 @@ Louis Rossmann mention: https://www.youtube.com/watch?v=aLW8WEwhg5w&lc=UgyGo3UJX
 
 Linus Tech Tips Employee Setup: https://youtu.be/VHByReaiJ4o?t=1227
 
+Live Overflow: https://nitter.net/LiveOverflow/status/1711778607293411779
+
 _____________________________
 
 #### Informative Videos
