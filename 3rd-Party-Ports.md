@@ -64,6 +64,10 @@ Kodi is open source home theater software. This plugin uses the YouTube plugin.
 
 #### Chromecast:
 
+[iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) by [@dmunozv04](https://github.com/dmunozv04/)
+
+Skips SponsorBlock segments on any TV-like YouTube client (Chromecast, Android TV, Apple TV, Samsung TV, Nintendo Switch, etc.)
+
 [Castblock Crystal](https://github.com/erdnaxeli/castblock) by [@erdnaxeli](https://github.com/erdnaxeli)
 
 Similar to the other utilities listed, but written in Crystal. Inspired by CastBlock but written from scratch to avoid some of its pitfalls.
@@ -94,11 +98,13 @@ A CLI utility written in JS that will automatically detect all Chromecasts on th
 
 [iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) by [@dmunozv04](https://github.com/dmunozv04/)
 
-Skips sponsors on Apple TVs that are on your local network.
+Skips sponsors on Apple TVs and any other TV-like interface that are on your local network.
 
 [SBRemote](https://github.com/bsharper/sbremote) by [@bsharper](https://github.com/bsharper/)
 
 Skips segments on paired Apple TVs.
+
+
 --------------------------------------
 
 #### Roku:
