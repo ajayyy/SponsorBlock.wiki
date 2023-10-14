@@ -28,6 +28,10 @@ Invidous Android client.
 
 Third party TV interface for YouTube. Supports auto skip, manual skip and seek bar highlighting.
 
+[iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) by [@dmunozv04](https://github.com/dmunozv04/)
+
+Skips SponsorBlock segments on any TV-like YouTube client (Chromecast, Android TV, Apple TV, Samsung TV, Nintendo Switch, etc.)
+
 --------------------------------------
 
 #### Userscript:
