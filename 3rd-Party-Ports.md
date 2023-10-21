@@ -224,6 +224,8 @@ For uses of the direct dataset, such as in neural networks, see https://github.c
 
 [Radium](https://github.com/zedseven/radium) Discord music bot that skips non music sections.
 
+[Bongo-Bot](https://github.com/Redhawk18/Bongo-Bot) Discord music bot that skips non music sections.
+
 [Auto-Editor](https://github.com/WyattBlue/auto-editor) Command line application for automatically editing video and audio by analyzing where sections are silent and cutting them up
 
 [NoVoicePlease](https://github.com/Myzel394/NoVoicePlease-server) Discord bot
