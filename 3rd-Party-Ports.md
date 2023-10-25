@@ -68,6 +68,8 @@ Kodi is open source home theater software. This plugin uses the YouTube plugin.
 
 #### Chromecast:
 
+Note: Newer Chromecast devices (Chromecast with Google TV) are actually Android TV devices and support Android apps. For those, check out [the Android TV options](https://github.com/ajayyy/SponsorBlock/wiki/3rd-Party-Ports#android-tv).
+
 [iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) by [@dmunozv04](https://github.com/dmunozv04/)
 
 Skips SponsorBlock segments on any TV-like YouTube client (Chromecast, Android TV, Apple TV, Samsung TV, Nintendo Switch, etc.)
