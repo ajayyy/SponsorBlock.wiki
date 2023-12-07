@@ -24,6 +24,8 @@ GiantGrantGames: https://youtu.be/_--LvdAHfVo?t=379
 
 Chris Titus: https://www.youtube.com/watch?v=Slyxy4SRqdI
 
+Safety Third: https://youtu.be/hJq4_Z9qTTg?t=1779
+
 ### Visible on screens
 
 Snazzy Labs reviewing Orion browser: https://www.youtube.com/watch?v=FxUk8gxzHI8&t=70s
