@@ -2,7 +2,7 @@
 
 SponsorBlock supports https://m.youtube.com
 
-This can be used with [Firefox Beta](https://play.google.com/store/apps/details?id=org.mozilla.firefox_beta)
+This can be used with [Firefox for Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox)
 
 You can then install it directly from [the Firefox Add-ons store](https://addons.mozilla.org/addon/sponsorblock) like normal (No collections are needed anymore).
 
