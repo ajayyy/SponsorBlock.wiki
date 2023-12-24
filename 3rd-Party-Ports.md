@@ -72,7 +72,7 @@ Note: Newer Chromecast devices (Chromecast with Google TV) are actually Android 
 
 [iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) by [@dmunozv04](https://github.com/dmunozv04/)
 
-Skips SponsorBlock segments on any TV-like YouTube client (Chromecast, Android TV, Apple TV, Samsung TV, Nintendo Switch, etc.)
+Skips SponsorBlock segments on any TV-like YouTube client (New Chromecast, Android TV, Apple TV, Samsung TV, Nintendo Switch, etc.)
 
 [Castblock Crystal](https://github.com/erdnaxeli/castblock) by [@erdnaxeli](https://github.com/erdnaxeli)
 
