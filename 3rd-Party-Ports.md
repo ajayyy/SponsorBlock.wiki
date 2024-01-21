@@ -4,7 +4,7 @@ These are not made or reviewed by me. Please send issues/feature requests to the
 
 #### Android: 
 
-[NewPipe x SponsorBlock (Fork of NewPipe)](https://github.com/polymorphicshade/NewPipe#newpipe-x-sponsorblock) by [@polymorphicshade](https://github.com/polymorphicshade)
+[Tubular (Fork of NewPipe)](https://github.com/polymorphicshade/Tubular) by [@polymorphicshade](https://github.com/polymorphicshade)
 
 NewPipe is a third-party Android App for YouTube. This fork supports skipping all categories, channel whitelisting and colour on the seekbar. This only supports auto skip, not manual skip.
 
