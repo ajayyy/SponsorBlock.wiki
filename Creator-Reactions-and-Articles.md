@@ -23,7 +23,7 @@ The Linux Experiment: https://youtu.be/t_vmXq_TbQ4?t=549
 
 GiantGrantGames: https://youtu.be/_--LvdAHfVo?t=379
 
-Chris Titus: https://www.youtube.com/watch?v=Slyxy4SRqdI
+Chris Titus: https://www.youtube.com/watch?v=Slyxy4SRqdI, https://www.youtube.com/watch?v=v26BwozrcbU
 
 Safety Third: https://youtu.be/hJq4_Z9qTTg?t=1779
 
