@@ -8,7 +8,6 @@ https://www.youtube.com/watch?v=CSOF8RFrihM&t=9151 (2:32:32)
 
 https://www.youtube.com/watch?v=nXNIdz535I0&t=4924 (1:22:05)
 
-
 Internet Comment Etiquette with Erik:
 
 https://www.youtube.com/watch?v=kF0ETMQ-DDs&t=478 (7:58)
@@ -36,6 +35,7 @@ Techhut: https://youtu.be/7PjpEW9PN84?t=403
 Louis Rossmann mention: https://www.youtube.com/watch?v=aLW8WEwhg5w&lc=UgyGo3UJXkfAaEQEenR4AaABAg.9h5ovg8TvvX9h5qNtcKB8t
 
 Linus Tech Tips Employee Setup: https://youtu.be/VHByReaiJ4o?t=1227
+Linus Tech Tips failing to make a promo impossible to skip with a reference: https://youtu.be/bpJlDaOzwXE?t=162
 
 Live Overflow: https://nitter.net/LiveOverflow/status/1711778607293411779
 
