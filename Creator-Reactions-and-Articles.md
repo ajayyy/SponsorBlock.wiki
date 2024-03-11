@@ -29,6 +29,7 @@ Safety Third: https://youtu.be/hJq4_Z9qTTg?t=1779
 ### Visible on screens
 
 Snazzy Labs reviewing Orion browser: https://www.youtube.com/watch?v=FxUk8gxzHI8&t=70s
+Snazzy Labs mention in yt-dlp: https://youtu.be/D2_8qJi2jpQ?t=1524
 
 Techhut: https://youtu.be/7PjpEW9PN84?t=403
 
