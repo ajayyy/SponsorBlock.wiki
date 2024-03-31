@@ -8,7 +8,7 @@ https://github.com/ajayyy/SponsorBlock/wiki/Safari
 
 App Store:
 
-[Yatee](https://apps.apple.com/app/yattee/id1595136629) is an open source Invidious-based 3rd-party YouTube client.
+[Yattee](https://apps.apple.com/app/yattee/id1595136629) is an open source Invidious-based 3rd-party YouTube client.
 
 Jailbreak:
 
