@@ -2,9 +2,7 @@
 
 SponsorBlock supports https://m.youtube.com
 
-This can be used with [Firefox for Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox)
-
-You can then install it directly from [the Firefox Add-ons store](https://addons.mozilla.org/addon/sponsorblock) like normal (No collections are needed anymore).
+This can be used with [Firefox](https://play.google.com/store/apps/details?id=org.mozilla.firefox). You can then install it directly from [the Firefox Add-ons store](https://addons.mozilla.org/addon/sponsorblock) like normal (No collections are needed anymore).
 
 It's also possible to use it on a chromium browser, such as Kiwi Browser, from the [Chrome Extensions Store](https://chrome.google.com/webstore/detail/sponsorblock-for-youtube/mnjggcdmjocbbbhaepdhchncahnbgone), but Kiwi Browser [is not recommended](https://fosstodon.org/@sponsorblock/110803883664782262).
 
