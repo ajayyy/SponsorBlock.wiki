@@ -26,6 +26,14 @@ Chris Titus: https://www.youtube.com/watch?v=Slyxy4SRqdI, https://www.youtube.co
 
 Safety Third: https://youtu.be/hJq4_Z9qTTg?t=1779
 
+### Server-side ad controversy
+
+Tech linked: https://youtu.be/50yz_BFL7ao
+
+LTT wan show: https://www.youtube.com/watch?v=qthqnD65P_0&list=PL8mG-RkN2uTw7PhlnAr4pZZz2QubIbujH&index=1&pp=iAQB
+
+SomeOrdinaryGamers: https://www.youtube.com/watch?v=9JYFMMNYz60
+
 ### Visible on screens
 
 Snazzy Labs reviewing Orion browser: https://www.youtube.com/watch?v=FxUk8gxzHI8&t=70s
