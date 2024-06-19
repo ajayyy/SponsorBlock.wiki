@@ -36,6 +36,8 @@ SomeOrdinaryGamers: https://www.youtube.com/watch?v=9JYFMMNYz60
 
 Louis Rossmann: https://www.youtube.com/watch?v=weP62wPEjRw
 
+spatnz: https://m.youtube.com/watch?v=4zUz_PsXqqY
+
 ### Visible on screens
 
 Snazzy Labs reviewing Orion browser: https://www.youtube.com/watch?v=FxUk8gxzHI8&t=70s
