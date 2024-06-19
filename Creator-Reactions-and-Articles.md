@@ -34,6 +34,8 @@ LTT wan show: https://www.youtube.com/watch?v=qthqnD65P_0&list=PL8mG-RkN2uTw7Phl
 
 SomeOrdinaryGamers: https://www.youtube.com/watch?v=9JYFMMNYz60
 
+Louis Rossmann: https://www.youtube.com/watch?v=weP62wPEjRw
+
 ### Visible on screens
 
 Snazzy Labs reviewing Orion browser: https://www.youtube.com/watch?v=FxUk8gxzHI8&t=70s
