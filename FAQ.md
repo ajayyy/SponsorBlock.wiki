@@ -1,1 +1,1 @@
-[This page has been moved](https://wiki.sponsor.ajay.app/index.php/FAQ)
+[This page has been moved](https://wiki.sponsor.ajay.app/w/FAQ)
