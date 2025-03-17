@@ -52,6 +52,10 @@ Linus Tech Tips failing to make a promo impossible to skip with a reference: htt
 
 Live Overflow: https://nitter.net/LiveOverflow/status/1711778607293411779
 
+3kliksphilip: https://youtu.be/ZUcPAPsnvkY?t=260
+
+Dolan Darker: https://www.youtube.com/watch?v=rfHosawDKo8
+
 _____________________________
 
 #### Informative Videos
