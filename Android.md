@@ -13,5 +13,5 @@ It's also possible to use it on a chromium browser, such as Kiwi Browser, from t
 - [Tubular](https://github.com/polymorphicshade/Tubular) is a fork of NewPipe that supports SponsorBlock. Enable it in settings.
 - [SkyTube](https://github.com/SkyTubeTeam/SkyTube) has support for SponsorBlock
 - [Clipious](https://github.com/lamarios/clipious) has support for SponsorBlock
-- [Sponsor Skip](https://codeberg.org/jaival/Sponsor-Skip) can skip segments in the official YouTube app by controlling the notification seek bar
+- [Sponsor Skip](https://codeberg.org/jaival/Sponsor-Skip) can skip segments in the original YouTube app by controlling the notification seek bar
 - There are [Android TV apps](https://github.com/ajayyy/SponsorBlock/wiki/3rd-Party-Ports#android-tv) as well.
