@@ -8,7 +8,7 @@ It's also possible to use it on a chromium browser, such as Kiwi Browser, from t
 
 **3rd-Party:**
 
-- [ReVanced](https://revanced.app) allows you to patch the original YouTube app with support for SponsorBlock
+- [Morphe](https://morphe.software) allows you to patch the original YouTube app with support for SponsorBlock
 - [LibreTube](https://github.com/libre-tube/LibreTube) is an Android client for Piped
 - [Tubular](https://github.com/polymorphicshade/Tubular) is a fork of NewPipe that supports SponsorBlock. Enable it in settings.
 - [SkyTube](https://github.com/SkyTubeTeam/SkyTube) has support for SponsorBlock
